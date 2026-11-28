@@ -1,0 +1,1153 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Chapter05\02_DataDrivenTestingUsingJSON_Test.spec.ts >> Data Driven Testing Using JSON
+- Location: tests\Chapter05\02_DataDrivenTestingUsingJSON_Test.spec.ts:3:1
+
+# Error details
+
+```
+TimeoutError: locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('link', { name: 'Playwright by Testers Talk☑️' }).first()
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - heading [level=1] [ref=e5]:
+          - img "Microsoft Logo Image" [ref=e6] [cursor=pointer]
+        - navigation [ref=e12]:
+          - menubar [ref=e13]:
+            - menuitem [ref=e14] [cursor=pointer]:
+              - link "Images" [ref=e15]:
+                - /url: /images?FORM=Z9LH
+            - menuitem [ref=e16] [cursor=pointer]:
+              - link "Videos" [ref=e17]:
+                - /url: /videos?FORM=Z9LH1
+            - menuitem [ref=e18] [cursor=pointer]:
+              - link "Shopping" [ref=e19]:
+                - /url: /shop?FORM=Z9LHS4
+            - menuitem [ref=e20] [cursor=pointer]:
+              - link "Maps" [ref=e21]:
+                - /url: /maps?FORM=Z9LH2
+            - menuitem [ref=e22] [cursor=pointer]:
+              - link "News" [ref=e23]:
+                - /url: /news/search?q=Top+stories&nvaug=%5bNewsVertical+Category%3d%22rt_MaxClass%22%5d&FORM=Z9LH3
+            - menuitem [ref=e24] [cursor=pointer]:
+              - text: . . .
+              - button "More" [ref=e25]
+      - complementary "Account Rewards and Preferences" [ref=e29]:
+        - link "Sign in Sign in" [ref=e30] [cursor=pointer]:
+          - /url: javascript:void(0)
+          - generic [ref=e31]: Sign in
+          - generic "Sign in" [ref=e32]
+        - button "Microsoft Rewards" [ref=e33] [cursor=pointer]:
+          - generic [ref=e34]: Rewards
+        - button "Settings and quick links" [ref=e43] [cursor=pointer]
+    - search [ref=e45]:
+      - button "Create images and text with AI" [ref=e48] [cursor=pointer]
+      - combobox "Enter your search term" [active] [ref=e53]: playwright by testers talk
+      - button "Clear" [ref=e54]
+      - generic "Suggestions" [ref=e57]:
+        - listbox "Suggestions" [ref=e61]:
+          - option "playwright by testers talking points" [ref=e62] [cursor=pointer]:
+            - generic [ref=e66]:
+              - text: playwright by testers
+              - strong [ref=e67]: talking points
+          - option "playwright by testers talking" [ref=e68] [cursor=pointer]:
+            - generic [ref=e72]:
+              - text: playwright by testers
+              - strong [ref=e73]: talking
+          - option "playwright by testers talk show" [ref=e74] [cursor=pointer]:
+            - generic [ref=e78]:
+              - text: playwright by testers
+              - strong [ref=e79]: talk show
+          - option "playwright by testers talk to me" [ref=e80] [cursor=pointer]:
+            - generic [ref=e84]:
+              - text: playwright by testers
+              - strong [ref=e85]: talk to me
+          - option "playwright by testers talking about playwright" [ref=e86] [cursor=pointer]:
+            - generic [ref=e90]:
+              - text: playwright by testers
+              - strong [ref=e91]: talking about playwright
+          - option "playwright by testers talkie ai" [ref=e92] [cursor=pointer]:
+            - generic [ref=e96]:
+              - text: playwright by testers
+              - strong [ref=e97]: talkie ai
+          - option "playwright by testers talking about selenium" [ref=e98] [cursor=pointer]:
+            - generic [ref=e102]:
+              - text: playwright by testers
+              - strong [ref=e103]: talking about selenium
+          - option "playwright by testers talking about testing" [ref=e104] [cursor=pointer]:
+            - generic [ref=e108]:
+              - text: playwright by testers
+              - strong [ref=e109]: talking about testing
+          - option "playwright by testers talk" [ref=e110] [cursor=pointer]:
+            - generic [ref=e114]:
+              - text: playwright by testers
+              - strong [ref=e115]: talk
+          - option "youtube playwright testers by talk" [ref=e116] [cursor=pointer]:
+            - generic [ref=e120]:
+              - strong [ref=e121]: youtube
+              - text: playwright
+              - strong [ref=e122]: testers
+              - text: by
+              - strong [ref=e123]: talk
+        - status [ref=e124]: 10 suggestions available, use up and down arrows to review
+      - group "Languages:" [ref=e126]:
+        - link "Hindi" [ref=e128] [cursor=pointer]:
+          - /url: /?setlang=hi&cc=in&cc=IN
+          - text: हिंदी
+        - link "Bangla (India)" [ref=e129] [cursor=pointer]:
+          - /url: /?setlang=bn&cc=in&cc=IN
+          - text: বাংলা
+        - link "Urdu (Pakistan)" [ref=e130] [cursor=pointer]:
+          - /url: /?setlang=ur&cc=in&cc=IN
+          - text: اردو
+        - link "Punjabi (Gurmukhi)" [ref=e131] [cursor=pointer]:
+          - /url: /?setlang=pa-guru&cc=in&cc=IN
+          - text: ਪੰਜਾਬੀ
+        - link "Marathi" [ref=e132] [cursor=pointer]:
+          - /url: /?setlang=mr&cc=in&cc=IN
+          - text: मराठी
+        - link "Telugu" [ref=e133] [cursor=pointer]:
+          - /url: /?setlang=te&cc=in&cc=IN
+          - text: తెలుగు
+        - link "Tamil" [ref=e134] [cursor=pointer]:
+          - /url: /?setlang=ta&cc=in&cc=IN
+          - text: தமிழ்
+        - link "Kannada" [ref=e135] [cursor=pointer]:
+          - /url: /?setlang=kn&cc=in&cc=IN
+          - text: ಕನ್ನಡ
+        - link "Gujarati" [ref=e136] [cursor=pointer]:
+          - /url: /?setlang=gu&cc=in&cc=IN
+          - text: ગુજરાતી
+        - link "Malayalam (India)" [ref=e137] [cursor=pointer]:
+          - /url: /?setlang=ml&cc=in&cc=IN
+          - text: മലയാളം
+        - link "Odia (India)" [ref=e138] [cursor=pointer]:
+          - /url: /?setlang=or&cc=in&cc=IN
+          - text: ଓଡ଼ିଆ
+      - button "Search" [ref=e140] [cursor=pointer]
+  - generic [ref=e143]:
+    - main [ref=e156]
+    - generic [ref=e160]:
+      - generic [ref=e161]:
+        - dialog "Bing homepage quiz Which river flows over the lava ledge at Rainbow Falls?" [ref=e163]:
+          - group "Bing homepage quiz Which river flows over the lava ledge at Rainbow Falls?" [ref=e164]:
+            - generic [ref=e165]: Bing homepage quiz
+            - generic [ref=e166]: Which river flows over the lava ledge at Rainbow Falls?
+            - list [ref=e167]:
+              - listitem [ref=e168]:
+                - 'link "Answer: A, Waimea River, 1 of 3" [ref=e169] [cursor=pointer]':
+                  - /url: /search?q=Wailuku+River&filters=mgzv3configlist%3A%22BingQA_Quiz_layout%22+IsConversation%3A%22True%22+btrequestsource%3A%22homepage%22+WQOskey%3A%22HPQuiz_20261126_RFHilo%22+WQId%3A%221%22+WQQI%3A%220%22+WQCI%3A%220%22+UserChoices%3A%220%22+ShowTimesTaskPaneTrigger%3A%22false%22+WQSCORE%3A%220%22&FORM=HPQUIZ
+                  - generic [ref=e170]: A
+                  - text: Waimea River
+              - listitem [ref=e171]:
+                - 'link "Answer: B, Hanalei Stream, 2 of 3" [ref=e172] [cursor=pointer]':
+                  - /url: /search?q=Wailuku+River&filters=mgzv3configlist%3A%22BingQA_Quiz_layout%22+IsConversation%3A%22True%22+btrequestsource%3A%22homepage%22+WQOskey%3A%22HPQuiz_20261126_RFHilo%22+WQId%3A%221%22+WQQI%3A%220%22+WQCI%3A%221%22+UserChoices%3A%221%22+ShowTimesTaskPaneTrigger%3A%22false%22+WQSCORE%3A%220%22&FORM=HPQUIZ
+                  - generic [ref=e173]: B
+                  - text: Hanalei Stream
+              - listitem [ref=e174]:
+                - 'link "Answer: C, Wailuku River, 3 of 3" [ref=e175] [cursor=pointer]':
+                  - /url: /search?q=Wailuku+River&filters=mgzv3configlist%3A%22BingQA_Quiz_layout%22+IsConversation%3A%22True%22+btrequestsource%3A%22homepage%22+WQOskey%3A%22HPQuiz_20261126_RFHilo%22+WQId%3A%221%22+WQQI%3A%220%22+WQCI%3A%222%22+UserChoices%3A%222%22+ShowTimesTaskPaneTrigger%3A%22false%22+WQSCORE%3A%221%22&FORM=HPQUIZ
+                  - generic [ref=e176]: C
+                  - text: Wailuku River
+        - generic [ref=e177]:
+          - generic:
+            - generic:
+              - link "Get the Bing Wallpaper app":
+                - /url: https://go.microsoft.com/fwlink/?linkid=2127455
+            - 'heading "Image of the day: Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA" [level=3]':
+              - 'link "Image of the day: Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA"':
+                - /url: /search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate:"20261125_1830"+mgzv3configlist:"BingQA_Encyclopedia_Layout"
+                - text: Rainbow Falls on the Wailuku River, Hilo, Hawaii, USA
+            - generic:
+              - generic: © Peter Unger/Getty Images
+              - list:
+                - listitem:
+                  - button "Download this image. Use of this image is restricted to wallpaper only."
+          - generic [ref=e178]:
+            - link [ref=e180] [cursor=pointer]:
+              - /url: /search?q=Rainbow+Falls+Wailuku+River+Hawaii&form=hpcapt&filters=HpDate:"20261125_1830"+mgzv3configlist:"BingQA_Encyclopedia_Layout"
+              - heading "Where rainbows fall" [level=2] [ref=e185]
+            - button "Expand image" [ref=e186] [cursor=pointer]
+            - generic [ref=e189] [cursor=pointer]:
+              - status [ref=e190]
+              - button "Previous image" [ref=e191]
+              - button "Next image" [disabled] [ref=e193]
+      - button "Feedback" [ref=e195] [cursor=pointer]
+      - generic [ref=e198]:
+        - region "Trending on Bing" [ref=e199]:
+          - generic:
+            - status [ref=e200]
+            - button "Toggle feed area position" [expanded] [ref=e201] [cursor=pointer]
+            - button "Previous news" [disabled]
+            - button "More news" [ref=e203] [cursor=pointer]
+          - list [ref=e205]:
+            - listitem [ref=e206]:
+              - list [ref=e207]:
+                - listitem [ref=e208] [cursor=pointer]:
+                  - link [ref=e209]:
+                    - /url: /search?q=Before+Akali+alliance%2c+BJP+prepared+Punjab+ground+with+Shivraj+Chouhan%e2%80%99s+visits+to+farmers&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_522E605233366F7E720C3B59BAAF163E%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%220%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e210]:
+                      - heading "Before Akali alliance, BJP prepared Punjab ground with Shivraj Chouhan’s visits to farmers" [level=2] [ref=e211]
+                      - img "© The Indian Express" [ref=e213]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/before-akali-alliance-bjp-prepared-punjab-ground-with-shivraj-chouhan-s-visits-to-farmers/ar-AA2ifi2Z?ocid=TobArticle
+                - listitem [ref=e217] [cursor=pointer]:
+                  - link [ref=e218]:
+                    - /url: /search?q=Chhote+Sarkar+and+orange+gamcha%3a+Inside+Anant+Singh%27s+daughter%27s+big+fat+Bihar+wedding+that+drew+5+lakh+people+%7c+Watch&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_291741DB62D92B6F5FE12C49FA8CF7AB%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%221%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e219]:
+                      - 'heading "Chhote Sarkar and orange gamcha: Inside Anant Singh''s daughter''s big fat Bihar wedding that drew 5 lakh people | Watch" [level=2] [ref=e220]'
+                      - img "© Moneycontrol" [ref=e222]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/lifestyle/other/chhote-sarkar-and-orange-gamcha-inside-anant-singh-s-daughter-s-big-fat-bihar-wedding-that-drew-5-lakh-people-watch/ar-AA2ifF7o?ocid=TobArticle
+                - listitem [ref=e226] [cursor=pointer]:
+                  - link [ref=e227]:
+                    - /url: /search?q=Ghaziabad+shocker%3a+Woman+slow-poisons+husband%2c+son+and+nephew+to+take+over+Rs+6+cr+business&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_67016272EA375DFD4AD1E31788A6060F%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%222%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e228]:
+                      - 'heading "Ghaziabad shocker: Woman slow-poisons husband, son and nephew to take over Rs 6 cr business" [level=2] [ref=e229]'
+                      - img "© ABP - Live" [ref=e231]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/ghaziabad-shocker-woman-slow-poisons-husband-son-and-nephew-to-take-over-rs-6-cr-business/ar-AA2ifSBA?ocid=TobArticle
+                - listitem [ref=e235] [cursor=pointer]:
+                  - link [ref=e236]:
+                    - /url: /search?q=Nvidia%e2%80%99s+China+link+revealed%3f+Investigation+claims+two+US-based+firms+with+Chinese+owners+are+buying+most+advanced+chips&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_56066EF37EE22BBADE475137EA4EAF4A%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%223%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e237]:
+                      - heading "Nvidia’s China link revealed? Investigation claims two US-based firms with Chinese owners are buying most advanced chips" [level=2] [ref=e238]
+                      - img "© Live Mint" [ref=e240]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/technology/general/nvidia-s-china-link-revealed-investigation-claims-two-us-based-firms-with-chinese-owners-are-buying-most-advanced-chips/ar-AA2ieYvr?ocid=TobArticle
+                - listitem [ref=e244] [cursor=pointer]:
+                  - link [ref=e245]:
+                    - /url: /search?q=Rohtak%3a+4+men+having+dinner+at+dhaba+shot+dead+near+police+station+in+suspected+gang+war&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_BC04F1ECA9B41240FC7C8D6DE2825EF6%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%224%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e246]:
+                      - 'heading "Rohtak: 4 men having dinner at dhaba shot dead near police station in suspected gang war" [level=2] [ref=e247]'
+                      - img "© The Daily Jagran" [ref=e249]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/rohtak-4-men-having-dinner-at-dhaba-shot-dead-near-police-station-in-suspected-gang-war/ar-AA2ieVRI?ocid=TobArticle
+                - listitem [ref=e253] [cursor=pointer]:
+                  - link [ref=e254]:
+                    - /url: /search?q=The+man+who+called+the+2008+crash+has+turned+bullish.+Here%27s+what+he%27s+buying&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_9CD7EE98FB409BE53D4C08BD3CD07AC8%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%225%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e255]:
+                      - heading "The man who called the 2008 crash has turned bullish. Here's what he's buying" [level=2] [ref=e256]
+                      - img "© NDTV Profit" [ref=e258]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/money/top-stocks/the-man-who-called-the-2008-crash-has-turned-bullish-here-s-what-he-s-buying/ar-AA2if3c0?ocid=TobArticle
+                - listitem [ref=e262] [cursor=pointer]:
+                  - link [ref=e263]:
+                    - /url: /search?q=Dash-cam+captures+electric+pole+falling+on+car+in+Bengaluru&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_B7D6402AE1FF948DD5659160BFF69BCD%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%226%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e264]:
+                      - heading "Dash-cam captures electric pole falling on car in Bengaluru" [level=2] [ref=e265]
+                      - img "© NDTV" [ref=e267]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/dash-cam-captures-electric-pole-falling-on-car-in-bengaluru/vi-AA2if6v1?ocid=TobArticle
+                - listitem [ref=e271] [cursor=pointer]:
+                  - link [ref=e272]:
+                    - /url: /search?q=18+years+later%2c+6+key+conspirators+of+26%2f11+attacks+operate+freely+in+Pakistan&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_0600FFB0D6B6BDA7912EED0E1F5679CC%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%227%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e273]:
+                      - heading "18 years later, 6 key conspirators of 26/11 attacks operate freely in Pakistan" [level=2] [ref=e274]
+                      - img "© Hindustan Times" [ref=e276]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/18-years-later-6-key-conspirators-of-26-11-attacks-operate-freely-in-pakistan/ar-AA2ifPLH?ocid=TobArticle
+                - listitem [ref=e280] [cursor=pointer]:
+                  - link [ref=e281]:
+                    - /url: /search?q=Surat%3a+Maharashtra+family+of+six+abducted%2c+thrown+into+canal%2c+13-year-old+survivor+approaches+police%3b+3+bodies+recovered&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_EE53E0EC1FC3463A2B675651DA1DB1EC%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%228%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e282]:
+                      - 'heading "Surat: Maharashtra family of six abducted, thrown into canal, 13-year-old survivor approaches police; 3 bodies recovered" [level=2] [ref=e283]'
+                      - img "© The Daily Jagran" [ref=e285]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/surat-maharashtra-family-of-six-abducted-thrown-into-canal-13-year-old-survivor-approaches-police-3-bodies-recovered/ar-AA2ifuZW?ocid=TobArticle
+                - listitem [ref=e289] [cursor=pointer]:
+                  - link [ref=e290]:
+                    - /url: /search?q=President+visit%3a+Traffic+curbs+in+city+tomorrow&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_3A869CD6EA1084A3DDEF9DB27E0759DC%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%229%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e291]:
+                      - 'heading "President visit: Traffic curbs in city tomorrow" [level=2] [ref=e292]'
+                      - img "© The New Indian Express" [ref=e294]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/president-visit-traffic-curbs-in-city-tomorrow/ar-AA2ifaMr?ocid=TobArticle
+                - listitem [ref=e298] [cursor=pointer]:
+                  - link [ref=e299]:
+                    - /url: /search?q=Trouble+mounting+for+Vijay+govt+as+section+of+priests+distance+itself+from+Karthigai+Deepam+row&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_74D95DAED8ED20B3F509DAD30C13A6FB%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2210%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e300]:
+                      - heading "Trouble mounting for Vijay govt as section of priests distance itself from Karthigai Deepam row" [level=2] [ref=e301]
+                      - img "© News18" [ref=e303]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/trouble-mounting-for-vijay-govt-as-section-of-priests-distance-itself-from-karthigai-deepam-row/ar-AA2ieTom?ocid=TobArticle
+                - listitem [ref=e307] [cursor=pointer]:
+                  - link [ref=e308]:
+                    - /url: /search?q=Local+terrorists+wiped+out%2c+hunt+on+for+35+PAK+terrorists+in+Kashmir&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_EFD6404540E1BC765745A82CFD5C5080%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2211%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e309]:
+                      - heading "Local terrorists wiped out, hunt on for 35 PAK terrorists in Kashmir" [level=2] [ref=e310]
+                      - img "© NDTV" [ref=e312]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/local-terrorists-wiped-out-hunt-on-for-35-pak-terrorists-in-kashmir/ar-AA2ifEHw?ocid=TobArticle
+                - listitem [ref=e316] [cursor=pointer]:
+                  - link [ref=e317]:
+                    - /url: /search?q=El+Nino+dampens+hopes%2c+but+one+cyclone+could+turn+season+around+in+Tamil+Nadu&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_B4E92450726A017054B87F4DF23E0EAF%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2212%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e318]:
+                      - heading "El Nino dampens hopes, but one cyclone could turn season around in Tamil Nadu" [level=2] [ref=e319]
+                      - img "© The Times of India" [ref=e321]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/weather/meteorology/el-nino-dampens-hopes-but-one-cyclone-could-turn-season-around-in-tamil-nadu/ar-AA2ieglD?ocid=TobArticle
+                - listitem [ref=e325] [cursor=pointer]:
+                  - link [ref=e326]:
+                    - /url: /search?q=IBM+gives+H-1B+professionals+three+weeks+to+relocate+or+leave+the+US&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_3688C2A6E8504A24A092DA6666E6B99E%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2213%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e327]:
+                      - heading "IBM gives H-1B professionals three weeks to relocate or leave the US" [level=2] [ref=e328]
+                      - img "© Hindustan Times" [ref=e330]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/money/human-resources/ibm-gives-h-1b-professionals-three-weeks-to-relocate-or-leave-the-us/ar-AA2ifp7r?ocid=TobArticle
+                - listitem [ref=e334] [cursor=pointer]:
+                  - link "Tata Trusts to approach Bombay HC against Tata Sons, 6 directors © Times Now ... BREAKING! Tata Trusts to approach Bombay HC against Tata Sons, 6 directors" [ref=e335]:
+                    - /url: /search?q=Tata+Trusts+to+approach+Bombay+HC+against+Tata+Sons%2c+6+directors&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_B1E0866069EA703D72D0A8E75F64AA3A%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2214%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e336]:
+                      - heading "Tata Trusts to approach Bombay HC against Tata Sons, 6 directors" [level=2] [ref=e337]
+                      - img "© Times Now" [ref=e339]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/money/executive-leadership-and-management/tata-trusts-to-approach-bombay-hc-against-tata-sons-6-directors/ar-AA2igmM4?ocid=TobArticle
+                      - generic "... BREAKING! Tata Trusts to approach Bombay HC against Tata Sons, 6 directors" [ref=e343]: BREAKING
+                - listitem [ref=e344] [cursor=pointer]:
+                  - link [ref=e345]:
+                    - /url: /search?q=Thirupparankundram+Deepam+row%3a+Tamil+Nadu+governor+seeks+explanation+from+TVK+govt&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_5FA94B9AD9B4E9F6465B0C5D68819B12%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2215%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e346]:
+                      - 'heading "Thirupparankundram Deepam row: Tamil Nadu governor seeks explanation from TVK govt" [level=2] [ref=e347]'
+                      - img "© The Times of India" [ref=e349]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/thirupparankundram-deepam-row-tamil-nadu-governor-seeks-explanation-from-tvk-govt/ar-AA2ifFAE?ocid=TobArticle
+                - listitem [ref=e353] [cursor=pointer]:
+                  - link [ref=e354]:
+                    - /url: /search?q=%27Gambhir%2c+just+look+at+how+he+is+hitting%27%3a+WC-winner+sends+strong+message+on+Sooryavanshi&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_23ABB4F71E18ECE5106CA4B051A047F5%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2216%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e355]:
+                      - 'heading "''Gambhir, just look at how he is hitting'': WC-winner sends strong message on Sooryavanshi" [level=2] [ref=e356]'
+                      - img "© The Times of India" [ref=e358]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/sports/cricket/gambhir-just-look-at-how-he-is-hitting-wc-winner-sends-strong-message-on-sooryavanshi/ar-AA2ig7hm?ocid=TobArticle
+                - listitem [ref=e362] [cursor=pointer]:
+                  - link [ref=e363]:
+                    - /url: /search?q=Singur%27s+997+acres+said+Tata+to+Nano+20+years+ago.+Will+welcome+Ashok+Leyland+now&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_4FECACA3061A3FFD9A4306A4B6DCFB4F%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2217%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e364]:
+                      - heading "Singur's 997 acres said Tata to Nano 20 years ago. Will welcome Ashok Leyland now" [level=2] [ref=e365]
+                      - img "© India Today" [ref=e367]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/money/general/singur-s-997-acres-said-tata-to-nano-20-years-ago-will-welcome-ashok-leyland-now/ar-AA2ifawf?ocid=TobArticle
+                - listitem [ref=e371] [cursor=pointer]:
+                  - link [ref=e372]:
+                    - /url: /search?q=Abandoned+by+families%2c+75-year-old+man+marries+63-year-old+woman+at+Himachal+old+age+home&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_12089BCD8E79147D2AF4241B24CF365B%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2218%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e373]:
+                      - heading "Abandoned by families, 75-year-old man marries 63-year-old woman at Himachal old age home" [level=2] [ref=e374]
+                      - img "© NDTV" [ref=e376]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/abandoned-by-families-75-year-old-man-marries-63-year-old-woman-at-himachal-old-age-home/ar-AA2ifRO6?ocid=TobArticle
+                - listitem [ref=e380] [cursor=pointer]:
+                  - link [ref=e381]:
+                    - /url: /search?q=%27Hit+back+with+25%25%27%3a+Indian+traders+urge+PM+Modi+to+impose+tit-for-tat+tariffs+on+US+goods&efirst=0&ecount=50&filters=tnTID%3a%22TOBP2_116A86A788DCB22EEE6B3E621F9D8CBF%22+tnVersion%3a%22a05f4956-4fff-4dea-8d04-6b978514de33%22+Segment%3a%22popularnow.carousel%22+tnCol%3a%2219%22+tnOrder%3a%220f494b31-1a27-4a10-ad5b-d2f81dfb111e%22&form=HPNN01
+                    - generic [ref=e382]:
+                      - 'heading "''Hit back with 25%'': Indian traders urge PM Modi to impose tit-for-tat tariffs on US goods" [level=2] [ref=e383]'
+                      - img "© News18" [ref=e385]
+                      - link "Read Article":
+                        - /url: https://www.msn.com/en-in/news/other/hit-back-with-25-indian-traders-urge-pm-modi-to-impose-tit-for-tat-tariffs-on-us-goods/ar-AA2ifHcG?ocid=TobArticle
+        - complementary [ref=e389]:
+          - main [ref=e398]:
+            - generic [ref=e400]:
+              - generic [ref=e401]:
+                - generic [ref=e404]:
+                  - tablist [ref=e406]:
+                    - tab "News story" [ref=e407] [cursor=pointer]
+                    - tab "News story" [ref=e409] [cursor=pointer]
+                    - tab "News story" [selected] [ref=e411] [cursor=pointer]
+                    - tab "News story" [ref=e413] [cursor=pointer]
+                    - tab "News story" [ref=e415] [cursor=pointer]
+                    - tab "News story" [ref=e417] [cursor=pointer]
+                    - tab "News story" [ref=e419] [cursor=pointer]
+                    - tab "News story" [ref=e421] [cursor=pointer]
+                    - tab "News story" [ref=e423] [cursor=pointer]
+                    - tab "News story" [ref=e425] [cursor=pointer]
+                    - tab "News story" [ref=e427] [cursor=pointer]
+                    - tab "News story" [ref=e429] [cursor=pointer]
+                    - tab "News story" [ref=e431] [cursor=pointer]
+                  - button [ref=e435]
+                  - button [ref=e438]
+                  - article "Abandoned by families, 75-year-old man marries 63-year-old woman at Himachal old age home" [ref=e439] [cursor=pointer]:
+                    - generic [ref=e441]:
+                      - generic [ref=e443]:
+                        - generic [ref=e444]:
+                          - generic [ref=e445]:
+                            - generic [ref=e446]: NDTV
+                            - generic [aria-hidden] [ref=e449]: ·
+                            - generic [ref=e450]: 2h
+                          - link "Abandoned by families, 75-year-old man marries 63-year-old woman at Himachal old age home, NDTV" [ref=e451]:
+                            - /url: https://www.msn.com/en-in/news/other/abandoned-by-families-75-year-old-man-marries-63-year-old-woman-at-himachal-old-age-home/ar-AA2ifRO6
+                            - text: Abandoned by families, 75-year-old man marries 63-year-old woman at Himachal old age home
+                        - generic "Abandoned by families, 75-year-old man marries 63-year-old woman at Himachal old age home" [ref=e455]:
+                          - generic [ref=e457]:
+                            - generic [ref=e458]:
+                              - button "23 Likes" [ref=e459]:
+                                - generic [ref=e463]: "23"
+                              - button "Dislike" [ref=e464]
+                            - link "Start the conversation" [ref=e469]:
+                              - /url: https://www.msn.com/en-in/news/other/abandoned-by-families-75-year-old-man-marries-63-year-old-woman-at-himachal-old-age-home/ar-AA2ifRO6#comments
+                              - button "Start the conversation" [ref=e470]
+                      - generic [ref=e473]:
+                        - button "Hide this story" [ref=e474]
+                        - button "See more" [ref=e476]
+                - article [ref=e478] [cursor=pointer]:
+                  - generic [ref=e483]:
+                    - generic [ref=e485]:
+                      - link [ref=e487]:
+                        - /url: https://www.msn.com/en-in/channel/topic/Top%20stories/tp-Y_0b495ad3-9beb-45f8-9214-c8e95aa2468f?cvid=0e4a8cfb1ad541f9f4d464726507a03c&ocid=BingHp01
+                        - heading "Top stories" [level=2] [ref=e488]
+                      - button "More options" [ref=e490]
+                    - list [ref=e493]:
+                      - listitem [ref=e494]:
+                        - link "Breaking Times Now 1h Tata Trusts to approach Bombay HC against Tata Sons, 6 directors" [ref=e495]:
+                          - /url: https://www.msn.com/en-in/money/executive-leadership-and-management/tata-trusts-to-approach-bombay-hc-against-tata-sons-6-directors/ar-AA2igmM4
+                          - generic [ref=e496]:
+                            - generic [ref=e497]:
+                              - generic: Breaking
+                              - generic [ref=e500]: Times Now ·1h
+                            - generic [ref=e501]: Tata Trusts to approach Bombay HC against Tata Sons, 6 directors
+                      - listitem [ref=e502]:
+                        - 'link "Hindustan Times 18m US tariffs on India: How rates have changed since Trump’s ‘Liberation Day’ to Section 301 probe" [ref=e503]':
+                          - /url: https://www.msn.com/en-in/news/other/us-tariffs-on-india-how-rates-have-changed-since-trump-s-liberation-day-to-section-301-probe/ar-AA2ifvTX
+                          - generic [ref=e504]:
+                            - generic [ref=e505]: Hindustan Times ·18m
+                            - generic [ref=e508]: "US tariffs on India: How rates have changed since Trump’s ‘Liberation Day’ to Section 301 probe"
+                      - listitem [ref=e509]:
+                        - link "Press Trust of India now LOC issued against CJP's Saurav Das, Centre tells Delhi HC" [ref=e510]:
+                          - /url: https://www.msn.com/en-in/news/other/loc-issued-against-cjp-s-saurav-das-centre-tells-delhi-hc/ar-AA2iftSa
+                          - generic [ref=e511]:
+                            - generic [ref=e512]: Press Trust of India ·now
+                            - generic [ref=e515]: LOC issued against CJP's Saurav Das, Centre tells Delhi HC
+                    - generic [ref=e517]:
+                      - generic [ref=e518]:
+                        - generic "Previous" [ref=e519]:
+                          - button "Previous" [ref=e520]
+                        - tablist [ref=e522]:
+                          - tab "Page 1" [selected] [ref=e523]
+                          - tab "Page 2" [ref=e525]
+                          - tab "Page 3" [ref=e527]
+                        - generic "Next" [ref=e529]:
+                          - button "Next" [ref=e530]
+                      - link "See more" [ref=e532]:
+                        - /url: https://www.msn.com/en-in/channel/topic/Top%20stories/tp-Y_0b495ad3-9beb-45f8-9214-c8e95aa2468f?cvid=0e4a8cfb1ad541f9f4d464726507a03c&ocid=BingHp01
+                - article [ref=e533] [cursor=pointer]:
+                  - generic [ref=e538]:
+                    - generic [ref=e540]:
+                      - link [ref=e542]:
+                        - /url: https://www.msn.com/en-in/play?ocid=BingHp01&cgfrom=cg_ntp_sd_cardtitle
+                        - heading "Games" [level=2] [ref=e543]
+                      - button "More options" [ref=e545]
+                    - list [ref=e549]:
+                      - generic:
+                        - listitem [ref=e550]:
+                          - 'link "Army Battalion: Zombie Defense" [ref=e551]':
+                            - /url: https://www.msn.com/en-in/play/games/army-battalion-zombie-defense/cg-9pd35rfg1xtm?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e552]:
+                              - 'img "Army Battalion: Zombie Defense"'
+                        - listitem [ref=e553]:
+                          - 'link "Escape from Vlogger: Runaway" [ref=e554]':
+                            - /url: https://www.msn.com/en-in/play/games/escape-from-vlogger-runaway/cg-9n6ffl374qtw?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e555]:
+                              - 'img "Escape from Vlogger: Runaway"'
+                        - listitem [ref=e556]:
+                          - link "Mansion Tale" [ref=e557]:
+                            - /url: https://www.msn.com/en-in/play/games/mansion-tale/cg-9n4rb3rv2sz1?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e558]:
+                              - img "Mansion Tale"
+                        - listitem [ref=e559]:
+                          - 'link "Idol Livestream: Doll Dress Up" [ref=e560]':
+                            - /url: https://www.msn.com/en-in/play/games/idol-livestream-doll-dress-up/cg-9nvf53gxpx1x?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e561]:
+                              - 'img "Idol Livestream: Doll Dress Up"'
+                        - listitem [ref=e562]:
+                          - link "Hexa Stack" [ref=e563]:
+                            - /url: https://www.msn.com/en-in/play/games/hexa-stack/cg-9nrtsrw7wfqb?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e564]:
+                              - img "Hexa Stack"
+                        - listitem [ref=e565]:
+                          - link "Cooking Rage" [ref=e566]:
+                            - /url: https://www.msn.com/en-in/play/games/cooking-rage/cg-9pmwbql8s7qn?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e567]:
+                              - img "Cooking Rage"
+                        - listitem [ref=e568]:
+                          - link "Castle Craft" [ref=e569]:
+                            - /url: https://www.msn.com/en-in/play/games/castle-craft/cg-9n55dd3dztd2?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e570]:
+                              - img "Castle Craft"
+                        - listitem [ref=e571]:
+                          - link "Merge Haven" [ref=e572]:
+                            - /url: https://www.msn.com/en-in/play/games/merge-haven/cg-9nv74hgpzr0n?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e573]:
+                              - img "Merge Haven"
+                        - listitem [ref=e574]:
+                          - link "Spades" [ref=e575]:
+                            - /url: https://www.msn.com/en-in/play/games/spades/cg-9n965bpl2zp1?cgfrom=cg_ntp_sd_cardgameitem&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&ei=6
+                            - generic [ref=e576]:
+                              - img "Spades"
+                    - generic [ref=e578]:
+                      - generic [ref=e579]:
+                        - generic "Previous" [ref=e580]:
+                          - button "Previous" [ref=e581]
+                        - tablist [ref=e583]:
+                          - tab "Page 1" [selected] [ref=e584]
+                          - tab "Page 2" [ref=e586]
+                          - tab "Page 3" [ref=e588]
+                          - tab "Page 4" [ref=e590]
+                          - tab "Page 5" [ref=e592]
+                          - tab "Page 6"
+                          - tab "Page 7"
+                          - tab "Page 8"
+                          - tab "Page 9"
+                        - generic "Next" [ref=e594]:
+                          - button "Next" [ref=e595]
+                      - link "Explore more games" [ref=e597]:
+                        - /url: https://www.msn.com/en-in/play?ocid=BingHp01&cgfrom=cg_ntp_sd_cardseemore
+                - 'article "Ramayana creates box office history: 12 records Ranbir Kapoor, Yash''s film has broken so far" [ref=e598] [cursor=pointer]':
+                  - generic [ref=e600]:
+                    - generic [ref=e602]:
+                      - generic [ref=e603]:
+                        - generic [ref=e604]:
+                          - generic [ref=e605]: News18
+                          - generic [aria-hidden] [ref=e608]: ·
+                          - generic [ref=e609]: 3d
+                        - 'link "Ramayana creates box office history: 12 records Ranbir Kapoor, Yash''s film has broken so far, News18" [ref=e610]':
+                          - /url: https://www.msn.com/en-in/entertainment/movies/ramayana-creates-box-office-history-12-records-ranbir-kapoor-yash-s-film-has-broken-so-far/ar-AA2hX0EP
+                          - text: "Ramayana creates box office history: 12 records Ranbir Kapoor, Yash's film has broken so far"
+                      - 'generic "Ramayana creates box office history: 12 records Ranbir Kapoor, Yash''s film has broken so far" [ref=e614]':
+                        - generic [ref=e616]:
+                          - generic [ref=e617]:
+                            - button "423 Likes" [ref=e618]:
+                              - generic [ref=e622]: "423"
+                            - button "Dislike" [ref=e623]
+                          - link "View comments 4 Comment" [ref=e628]:
+                            - /url: https://www.msn.com/en-in/entertainment/movies/ramayana-creates-box-office-history-12-records-ranbir-kapoor-yash-s-film-has-broken-so-far/ar-AA2hX0EP#comments
+                            - button "View comments 4 Comment" [ref=e629]
+                            - generic [aria-hidden] [ref=e632]: "4"
+                    - generic [ref=e633]:
+                      - button "Hide this story" [ref=e634]
+                      - button "See more" [ref=e636]
+                - article "In 1979, 30 mongooses were released on a Japanese island to control snakes and rats; 45 years later, scientists declared them eradicated" [ref=e638] [cursor=pointer]:
+                  - generic [ref=e640]:
+                    - generic [ref=e642]:
+                      - generic [ref=e643]:
+                        - generic [ref=e644]: Moneycontrol
+                        - link "In 1979, 30 mongooses were released on a Japanese island to control snakes and rats; 45 years later, scientists declared them eradicated, Moneycontrol" [ref=e648]:
+                          - /url: https://www.msn.com/en-in/money/general/in-1979-30-mongooses-were-released-on-a-japanese-island-to-control-snakes-and-rats-45-years-later-scientists-declared-them-eradicated/ar-AA2dba9x
+                          - text: In 1979, 30 mongooses were released on a Japanese island to control snakes and rats; 45 years later, scientists declared them eradicated
+                      - generic "In 1979, 30 mongooses were released on a Japanese island to control snakes and rats; 45 years later, scientists declared them eradicated" [ref=e652]:
+                        - generic [ref=e654]:
+                          - generic [ref=e655]:
+                            - button "248 Likes" [ref=e656]:
+                              - generic [ref=e660]: "248"
+                            - button "Dislike" [ref=e661]
+                          - link "View comments 4 Comment" [ref=e666]:
+                            - /url: https://www.msn.com/en-in/money/general/in-1979-30-mongooses-were-released-on-a-japanese-island-to-control-snakes-and-rats-45-years-later-scientists-declared-them-eradicated/ar-AA2dba9x#comments
+                            - button "View comments 4 Comment" [ref=e667]
+                            - generic [aria-hidden] [ref=e670]: "4"
+                    - generic [ref=e671]:
+                      - button "Hide this story" [ref=e672]
+                      - button "See more" [ref=e674]
+                - 'article "Gold rate today (November 25, 2026): Gold prices slip; check 24K, 22K and 18K rates in Delhi, Mumbai, Kolkata, Chennai and other cities" [ref=e676] [cursor=pointer]':
+                  - generic [ref=e678]:
+                    - generic [ref=e680]:
+                      - generic [ref=e681]:
+                        - generic [ref=e682]:
+                          - generic [ref=e683]: Times Now
+                          - generic [aria-hidden] [ref=e686]: ·
+                          - generic [ref=e687]: 1d
+                        - 'link "Gold rate today (November 25, 2026): Gold prices slip; check 24K, 22K and 18K rates in Delhi, Mumbai, Kolkata, Chennai and other cities, Times Now" [ref=e688]':
+                          - /url: https://www.msn.com/en-in/money/economy/gold-rate-today-november-25-2026-gold-prices-slip-check-24k-22k-and-18k-rates-in-delhi-mumbai-kolkata-chennai-and-other-cities/ar-AA2iaXvb
+                          - text: "Gold rate today (November 25, 2026): Gold prices slip; check 24K, 22K and 18K rates in Delhi, Mumbai, Kolkata, Chennai and other cities"
+                      - 'generic "Gold rate today (November 25, 2026): Gold prices slip; check 24K, 22K and 18K rates in Delhi, Mumbai, Kolkata, Chennai and other cities" [ref=e692]':
+                        - generic [ref=e694]:
+                          - generic [ref=e695]:
+                            - button "63 Likes" [ref=e696]:
+                              - generic [ref=e700]: "63"
+                            - button "Dislike" [ref=e701]
+                          - link "Start the conversation" [ref=e706]:
+                            - /url: https://www.msn.com/en-in/money/economy/gold-rate-today-november-25-2026-gold-prices-slip-check-24k-22k-and-18k-rates-in-delhi-mumbai-kolkata-chennai-and-other-cities/ar-AA2iaXvb#comments
+                            - button "Start the conversation" [ref=e707]
+                    - generic [ref=e710]:
+                      - button "Hide this story" [ref=e711]
+                      - button "See more" [ref=e713]
+                - article "A man climbed inside a giant Roman storage jar around 1,600 years ago and never came out; archaeologists think they know what he was hiding from" [ref=e715] [cursor=pointer]:
+                  - generic [ref=e717]:
+                    - generic [ref=e719]:
+                      - generic [ref=e720]:
+                        - generic [ref=e721]: The Times of India
+                        - link "A man climbed inside a giant Roman storage jar around 1,600 years ago and never came out; archaeologists think they know what he was hiding from, The Times of India" [ref=e725]:
+                          - /url: https://www.msn.com/en-in/news/other/a-man-climbed-inside-a-giant-roman-storage-jar-around-1-600-years-ago-and-never-came-out-archaeologists-think-they-know-what-he-was-hiding-from/ar-AA2bNNUd
+                          - text: A man climbed inside a giant Roman storage jar around 1,600 years ago and never came out; archaeologists think they know what he was hiding from
+                      - generic "A man climbed inside a giant Roman storage jar around 1,600 years ago and never came out; archaeologists think they know what he was hiding from" [ref=e729]:
+                        - generic [ref=e731]:
+                          - generic [ref=e732]:
+                            - button "221 Likes" [ref=e733]:
+                              - generic [ref=e737]: "221"
+                            - button "Dislike" [ref=e738]
+                          - link "Start the conversation" [ref=e743]:
+                            - /url: https://www.msn.com/en-in/news/other/a-man-climbed-inside-a-giant-roman-storage-jar-around-1-600-years-ago-and-never-came-out-archaeologists-think-they-know-what-he-was-hiding-from/ar-AA2bNNUd#comments
+                            - button "Start the conversation" [ref=e744]
+                    - generic [ref=e747]:
+                      - button "Hide this story" [ref=e748]
+                      - button "See more" [ref=e750]
+                - article "What is Japan doing to sandwiches? They somehow make them feel perfect" [ref=e752] [cursor=pointer]:
+                  - generic [ref=e754]:
+                    - button "Play video preview" [ref=e759]
+                    - generic [ref=e761]:
+                      - generic [ref=e762]:
+                        - generic [ref=e763]:
+                          - generic [ref=e764]: Best Ever Food Review Show
+                          - generic [aria-hidden] [ref=e767]: ·
+                          - generic [ref=e768]: 5d
+                        - link "What is Japan doing to sandwiches? They somehow make them feel perfect, Best Ever Food Review Show" [ref=e769]:
+                          - /url: https://www.msn.com/en-in/food-and-drink/recipes/what-is-japan-doing-to-sandwiches-they-somehow-make-them-feel-perfect/vi-AA2aVtbX
+                          - text: What is Japan doing to sandwiches? They somehow make them feel perfect
+                      - generic "What is Japan doing to sandwiches? They somehow make them feel perfect" [ref=e773]:
+                        - generic [ref=e775]:
+                          - generic [ref=e776]:
+                            - button "310 Likes" [ref=e777]:
+                              - generic [ref=e781]: "310"
+                            - button "Dislike" [ref=e782]
+                          - link "Start the conversation" [ref=e787]:
+                            - /url: https://www.msn.com/en-in/food-and-drink/recipes/what-is-japan-doing-to-sandwiches-they-somehow-make-them-feel-perfect/vi-AA2aVtbX#comments
+                            - button "Start the conversation" [ref=e788]
+                    - generic [ref=e791]:
+                      - button "Hide this story" [ref=e792]
+                      - button "See more" [ref=e794]
+                - article [ref=e796] [cursor=pointer]:
+                  - generic [ref=e802]:
+                    - generic [ref=e804]:
+                      - link [ref=e806]:
+                        - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc
+                        - heading "Haveli" [level=2] [ref=e807]
+                      - button "My location" [ref=e808]
+                      - button "More options" [ref=e810]
+                    - generic [ref=e814]:
+                      - generic [ref=e815]:
+                        - generic [ref=e817]:
+                          - link [ref=e818]:
+                            - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc
+                            - img "Sunny" [ref=e819]
+                          - link "30°C" [ref=e820]:
+                            - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc
+                            - generic [ref=e821]: ‎30‎
+                            - generic [ref=e822]: ‎°C‎
+                        - generic [ref=e825]:
+                          - link "Temperatures to plummet next Tuesday" [ref=e827]:
+                            - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=6
+                          - link "See full forecast" [ref=e829]:
+                            - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=6
+                            - img "arrow" [ref=e830]
+                      - list [ref=e833]:
+                        - listitem [ref=e834]:
+                          - generic "Weather forecast Today High temperature 32° Low temperature 18°" [ref=e835]:
+                            - link "Weather forecast Today High temperature 32° Low temperature 18°" [ref=e836]:
+                              - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=1
+                              - generic:
+                                - generic:
+                                  - generic "Today"
+                                  - generic:
+                                    - img "Sunny"
+                                  - generic:
+                                    - generic "High temperature 32°": ‎32°‎
+                                    - generic "Low temperature 18°": ‎18°‎
+                        - listitem [ref=e837]:
+                          - generic "Weather forecast Fri High temperature 31° Low temperature 17°" [ref=e838]:
+                            - link "Weather forecast Fri High temperature 31° Low temperature 17°" [ref=e839]:
+                              - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=2
+                              - generic:
+                                - generic:
+                                  - generic "Fri"
+                                  - generic:
+                                    - img "Sunny"
+                                  - generic:
+                                    - generic "High temperature 31°": ‎31°‎
+                                    - generic "Low temperature 17°": ‎17°‎
+                        - listitem [ref=e840]:
+                          - generic "Weather forecast Sat High temperature 31° Low temperature 19°" [ref=e841]:
+                            - link "Weather forecast Sat High temperature 31° Low temperature 19°" [ref=e842]:
+                              - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=3
+                              - generic:
+                                - generic:
+                                  - generic "Sat"
+                                  - generic:
+                                    - img "Sunny"
+                                  - generic:
+                                    - generic "High temperature 31°": ‎31°‎
+                                    - generic "Low temperature 19°": ‎19°‎
+                        - listitem [ref=e843]:
+                          - generic "Weather forecast Sun High temperature 30° Low temperature 19°" [ref=e844]:
+                            - link "Weather forecast Sun High temperature 30° Low temperature 19°" [ref=e845]:
+                              - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=4
+                              - generic:
+                                - generic:
+                                  - generic "Sun"
+                                  - generic:
+                                    - img "Mostly sunny"
+                                  - generic:
+                                    - generic "High temperature 30°": ‎30°‎
+                                    - generic "Low temperature 19°": ‎19°‎
+                        - listitem [ref=e846]:
+                          - generic "Weather forecast Mon High temperature 28° Low temperature 17°" [ref=e847]:
+                            - link "Weather forecast Mon High temperature 28° Low temperature 17°" [ref=e848]:
+                              - /url: https://www.msn.com/en-in/weather/forecast/in-Haveli,Maharashtra?loc=eyJsIjoiSGF2ZWxpIiwiciI6Ik1haGFyYXNodHJhIiwiYyI6IkluZGlhIiwiaSI6IklOIiwiZyI6ImVuLWluIiwieCI6NzMuODM0MzEyNDM4OTY0ODQsInkiOjE4LjQzNjUwMDU0OTMxNjQwNn0%3D&weadegreetype=C&ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c&content=TeaserDayTempChange_wxnwtsdtrdc&day=5
+                              - generic:
+                                - generic:
+                                  - generic "Mon"
+                                  - generic:
+                                    - img "Mostly sunny"
+                                  - generic:
+                                    - generic "High temperature 28°": ‎28°‎
+                                    - generic "Low temperature 17°": ‎17°‎
+                    - button "See full forecast" [ref=e851]
+              - generic [ref=e852]:
+                - article [ref=e853] [cursor=pointer]:
+                  - generic [ref=e858]:
+                    - generic [ref=e860]:
+                      - link [ref=e862]:
+                        - /url: https://www.msn.com/en-in/channel/topic/Top Engaging News/tp-Y_42e62c1c-32a7-462e-a6b0-8a718bfe473d?ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c
+                        - heading "Top Engaging News" [level=2] [ref=e863]
+                      - button "More options" [ref=e865]
+                    - generic [ref=e867]:
+                      - link "News18 13 Comments Jim Carrey marries for the 3rd time at 64, ties knot with 32-year-old girlfriend Min Ah" [ref=e869]:
+                        - /url: https://www.msn.com/en-in/entertainment/celebrities/jim-carrey-marries-for-the-3rd-time-at-64-ties-knot-with-32-year-old-girlfriend-min-ah/ar-AA2dk8bG
+                        - generic [ref=e870]:
+                          - generic [ref=e872]: News18
+                          - link "13 Comments" [ref=e874]:
+                            - /url: https://www.msn.com/en-in/entertainment/celebrities/jim-carrey-marries-for-the-3rd-time-at-64-ties-knot-with-32-year-old-girlfriend-min-ah/ar-AA2dk8bG#comments
+                            - paragraph [ref=e876]: "13"
+                        - paragraph [ref=e877]: Jim Carrey marries for the 3rd time at 64, ties knot with 32-year-old girlfriend Min Ah
+                      - 'link "Hindustan Times 6 Comments Australians are laid-back: Indian man compares public holidays in Australia and India, internet reacts" [ref=e879]':
+                        - /url: https://www.msn.com/en-in/news/other/australians-are-laid-back-indian-man-compares-public-holidays-in-australia-and-india-internet-reacts/ar-AA2dmmhs
+                        - generic [ref=e880]:
+                          - generic [ref=e882]: Hindustan Times
+                          - link "6 Comments" [ref=e884]:
+                            - /url: https://www.msn.com/en-in/news/other/australians-are-laid-back-indian-man-compares-public-holidays-in-australia-and-india-internet-reacts/ar-AA2dmmhs#comments
+                            - paragraph [ref=e886]: "6"
+                        - paragraph [ref=e887]: "Australians are laid-back: Indian man compares public holidays in Australia and India, internet reacts"
+                      - link "ABP - Live 2 Comments Washington Sundar out of India T20I squad, BCCI names surprise replacement" [ref=e889]:
+                        - /url: https://www.msn.com/en-in/sports/cricket/washington-sundar-out-of-india-t20i-squad-bcci-names-surprise-replacement/ar-AA2dltlt
+                        - generic [ref=e890]:
+                          - generic [ref=e892]: ABP - Live
+                          - link "2 Comments" [ref=e894]:
+                            - /url: https://www.msn.com/en-in/sports/cricket/washington-sundar-out-of-india-t20i-squad-bcci-names-surprise-replacement/ar-AA2dltlt#comments
+                            - paragraph [ref=e896]: "2"
+                        - paragraph [ref=e897]: Washington Sundar out of India T20I squad, BCCI names surprise replacement
+                    - generic [ref=e899]:
+                      - generic [ref=e900]:
+                        - generic "Previous" [ref=e901]:
+                          - button "Previous" [ref=e902]
+                        - tablist [ref=e904]:
+                          - tab "Page 1" [selected] [ref=e905]
+                          - tab "Page 2" [ref=e907]
+                          - tab "Page 3" [ref=e909]
+                        - generic "Next" [ref=e911]:
+                          - button "Next" [ref=e912]
+                      - link "See more" [ref=e914]:
+                        - /url: https://www.msn.com/en-in/channel/topic/Top Engaging News/tp-Y_42e62c1c-32a7-462e-a6b0-8a718bfe473d?ocid=BingHp01&cvid=0e4a8cfb1ad541f9f4d464726507a03c
+                - article [ref=e915] [cursor=pointer]
+                - 'article "Islam set to become world''s largest religion by 2035: report" [ref=e922] [cursor=pointer]':
+                  - generic [ref=e924]:
+                    - button "Play video preview" [ref=e929]
+                    - generic [ref=e931]:
+                      - generic [ref=e932]:
+                        - generic [ref=e933]:
+                          - generic [ref=e934]: NDTV
+                          - generic [aria-hidden] [ref=e937]: ·
+                          - generic [ref=e938]: 6d
+                        - 'link "Islam set to become world''s largest religion by 2035: report, NDTV" [ref=e939]':
+                          - /url: https://www.msn.com/en-in/news/other/islam-set-to-become-world-s-largest-religion-by-2035-report/vi-AA2hNgWx
+                          - text: "Islam set to become world's largest religion by 2035: report"
+                      - 'generic "Islam set to become world''s largest religion by 2035: report" [ref=e943]':
+                        - generic [ref=e945]:
+                          - generic [ref=e946]:
+                            - button "62 Likes" [ref=e947]:
+                              - generic [ref=e951]: "62"
+                            - button "Dislike" [ref=e952]
+                          - link "Start the conversation" [ref=e957]:
+                            - /url: https://www.msn.com/en-in/news/other/islam-set-to-become-world-s-largest-religion-by-2035-report/vi-AA2hNgWx#comments
+                            - button "Start the conversation" [ref=e958]
+                    - generic [ref=e961]:
+                      - button "Hide this story" [ref=e962]
+                      - button "See more" [ref=e964]
+                - article [ref=e966] [cursor=pointer]:
+                  - generic [ref=e972]:
+                    - generic [ref=e974]:
+                      - img "Watchlist suggestions" [ref=e976]
+                      - link [ref=e977]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?ocid=BingHp01
+                        - heading "Watchlist suggestions" [level=2] [ref=e978]
+                      - button "More options" [ref=e980]
+                    - generic [ref=e985]:
+                      - link "USD/INR US Dollar/Indian Rupee ‎+0.28%‎ 92.4875" [ref=e987]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?id=avyo8m&ocid=BingHp01
+                        - generic [ref=e988]:
+                          - generic [ref=e989]: USD/INR
+                          - generic [ref=e991]: US Dollar/Indian Rupee
+                        - generic [ref=e997]:
+                          - generic [ref=e998]: ‎+0.28%‎
+                          - generic [ref=e999]: "92.4875"
+                        - button "Add to watchlist" [ref=e1002]
+                      - link "24K Gold (10 Grams) - Indian Rupee XAUINR ‎+0.69%‎ 144496" [ref=e1007]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?id=cejq77&ocid=BingHp01
+                        - generic [ref=e1008]:
+                          - generic [ref=e1009]: 24K Gold (10 Grams) - Indian Rupee
+                          - generic [ref=e1011]: XAUINR
+                        - generic [ref=e1017]:
+                          - generic [ref=e1018]: ‎+0.69%‎
+                          - generic [ref=e1019]: "144496"
+                        - button "Add to watchlist" [ref=e1022]
+                      - link "Silver Silver Rising fast ‎+2.59%‎ 41.10" [ref=e1027]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?id=auvwr7&noti=Price&ocid=BingHp01
+                        - generic [ref=e1028]:
+                          - generic [ref=e1029]:
+                            - generic [ref=e1030]: Silver
+                            - img "Silver" [ref=e1031]
+                          - generic [ref=e1032]: Rising fast
+                        - generic [ref=e1038]:
+                          - generic [ref=e1039]: ‎+2.59%‎
+                          - generic [ref=e1040]: "41.10"
+                        - button "Add to watchlist" [ref=e1043]
+                      - link "Dominion Energy, Inc. D ‎+1.04%‎ 67.99" [ref=e1048]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?id=a1qpw7&ocid=BingHp01
+                        - generic [ref=e1049]:
+                          - generic [ref=e1050]: Dominion Energy, Inc.
+                          - generic [ref=e1052]: D
+                        - generic [ref=e1058]:
+                          - generic [ref=e1059]: ‎+1.04%‎
+                          - generic [ref=e1060]: "67.99"
+                        - button "Add to watchlist" [ref=e1063]
+                      - link "Tata Steel Ltd Tata Steel Ltd Rising fast ‎+2.23%‎ 162.85" [ref=e1068]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?id=ahkaa2&noti=Price&ocid=BingHp01
+                        - generic [ref=e1069]:
+                          - generic [ref=e1070]:
+                            - generic [ref=e1071]: Tata Steel Ltd
+                            - img "Tata Steel Ltd" [ref=e1072]
+                          - generic [ref=e1073]: Rising fast
+                        - generic [ref=e1079]:
+                          - generic [ref=e1080]: ‎+2.23%‎
+                          - generic [ref=e1081]: "162.85"
+                        - button "Add to watchlist" [ref=e1084]
+                    - generic [ref=e1089]:
+                      - generic [ref=e1090]:
+                        - generic "Previous" [ref=e1091]:
+                          - button "Previous" [ref=e1092]
+                        - tablist [ref=e1094]:
+                          - tab "Page 1" [selected] [ref=e1095]
+                          - tab "Page 2" [ref=e1097]
+                          - tab "Page 3" [ref=e1099]
+                          - tab "Page 4" [ref=e1101]
+                          - tab "Page 5" [ref=e1103]
+                          - tab "Page 6"
+                          - tab "Page 7"
+                        - generic "Next" [ref=e1105]:
+                          - button "Next" [ref=e1106]
+                      - link "See watchlist suggestions" [ref=e1108]:
+                        - /url: https://www.msn.com/en-in/money/watchlist?ocid=BingHp01
+                - article "Plastic surgeon examines a real-life red skull condition" [ref=e1109] [cursor=pointer]:
+                  - generic [ref=e1111]:
+                    - button "Play video preview" [ref=e1116]
+                    - generic [ref=e1118]:
+                      - generic [ref=e1119]:
+                        - generic [ref=e1120]:
+                          - generic [ref=e1121]: Doctor Youn
+                          - generic [aria-hidden] [ref=e1124]: ·
+                          - generic [ref=e1125]: 1w
+                        - link "Plastic surgeon examines a real-life red skull condition, Doctor Youn" [ref=e1126]:
+                          - /url: https://www.msn.com/en-in/health/general/plastic-surgeon-examines-a-real-life-red-skull-condition/vi-AA2hDTU6
+                          - text: Plastic surgeon examines a real-life red skull condition
+                      - generic "Plastic surgeon examines a real-life red skull condition" [ref=e1130]:
+                        - generic [ref=e1132]:
+                          - generic [ref=e1133]:
+                            - button "86 Likes" [ref=e1134]:
+                              - generic [ref=e1138]: "86"
+                            - button "Dislike" [ref=e1139]
+                          - link "View comments 2 Comment" [ref=e1144]:
+                            - /url: https://www.msn.com/en-in/health/general/plastic-surgeon-examines-a-real-life-red-skull-condition/vi-AA2hDTU6#comments
+                            - button "View comments 2 Comment" [ref=e1145]
+                            - generic [aria-hidden] [ref=e1148]: "2"
+                    - generic [ref=e1149]:
+                      - button "Hide this story" [ref=e1150]
+                      - button "See more" [ref=e1152]
+                - article "Cigarettes are offered to Lord Shiva at this temple; why you need to visit at least once" [ref=e1154] [cursor=pointer]:
+                  - generic [ref=e1156]:
+                    - generic [ref=e1158]:
+                      - generic [ref=e1159]:
+                        - generic [ref=e1160]: Her Zindagi
+                        - link "Cigarettes are offered to Lord Shiva at this temple; why you need to visit at least once, Her Zindagi" [ref=e1164]:
+                          - /url: https://www.msn.com/en-in/news/other/cigarettes-are-offered-to-lord-shiva-at-this-temple-why-you-need-to-visit-at-least-once/ar-AA29rxgj
+                          - text: Cigarettes are offered to Lord Shiva at this temple; why you need to visit at least once
+                      - generic "Cigarettes are offered to Lord Shiva at this temple; why you need to visit at least once" [ref=e1168]:
+                        - generic [ref=e1170]:
+                          - generic [ref=e1171]:
+                            - button "420 Likes" [ref=e1172]:
+                              - generic [ref=e1176]: "420"
+                            - button "Dislike" [ref=e1177]
+                          - link "View comments 1 Comment" [ref=e1182]:
+                            - /url: https://www.msn.com/en-in/news/other/cigarettes-are-offered-to-lord-shiva-at-this-temple-why-you-need-to-visit-at-least-once/ar-AA29rxgj#comments
+                            - button "View comments 1 Comment" [ref=e1183]
+                            - generic [aria-hidden] [ref=e1186]: "1"
+                    - generic [ref=e1187]:
+                      - button "Hide this story" [ref=e1188]
+                      - button "See more" [ref=e1190]
+                - article [ref=e1192] [cursor=pointer]
+                - 'article "Marriage vs live-in relationships: Mohan Bhagwat sparks fresh debate on modern relationships" [ref=e1199] [cursor=pointer]':
+                  - generic [ref=e1201]:
+                    - generic [ref=e1203]:
+                      - generic [ref=e1204]:
+                        - generic [ref=e1205]: Times Now
+                        - 'link "Marriage vs live-in relationships: Mohan Bhagwat sparks fresh debate on modern relationships, Times Now" [ref=e1209]':
+                          - /url: https://www.msn.com/en-in/news/other/marriage-vs-live-in-relationships-mohan-bhagwat-sparks-fresh-debate-on-modern-relationships/ar-AA28MBdK
+                          - text: "Marriage vs live-in relationships: Mohan Bhagwat sparks fresh debate on modern relationships"
+                      - 'generic "Marriage vs live-in relationships: Mohan Bhagwat sparks fresh debate on modern relationships" [ref=e1213]':
+                        - generic [ref=e1215]:
+                          - generic [ref=e1216]:
+                            - button "506 Likes" [ref=e1217]:
+                              - generic [ref=e1221]: "506"
+                            - button "Dislike" [ref=e1222]
+                          - link "View comments 10 Comment" [ref=e1227]:
+                            - /url: https://www.msn.com/en-in/news/other/marriage-vs-live-in-relationships-mohan-bhagwat-sparks-fresh-debate-on-modern-relationships/ar-AA28MBdK#comments
+                            - button "View comments 10 Comment" [ref=e1228]
+                            - generic [aria-hidden] [ref=e1231]: "10"
+                    - generic [ref=e1232]:
+                      - button "Hide this story" [ref=e1233]
+                      - button "See more" [ref=e1235]
+                - 'article "Fact check: Sara Tendulkar to marry Sunny Deol''s son Rajveer Deol? Here''s the truth" [ref=e1237] [cursor=pointer]':
+                  - generic [ref=e1239]:
+                    - generic [ref=e1241]:
+                      - generic [ref=e1242]:
+                        - generic [ref=e1243]:
+                          - generic [ref=e1244]: News18
+                          - generic [aria-hidden] [ref=e1247]: ·
+                          - generic [ref=e1248]: 2d
+                        - 'link "Fact check: Sara Tendulkar to marry Sunny Deol''s son Rajveer Deol? Here''s the truth, News18" [ref=e1249]':
+                          - /url: https://www.msn.com/en-in/news/other/fact-check-sara-tendulkar-to-marry-sunny-deol-s-son-rajveer-deol-here-s-the-truth/ar-AA2i1Zrs
+                          - text: "Fact check: Sara Tendulkar to marry Sunny Deol's son Rajveer Deol? Here's the truth"
+                      - 'generic "Fact check: Sara Tendulkar to marry Sunny Deol''s son Rajveer Deol? Here''s the truth" [ref=e1253]':
+                        - generic [ref=e1255]:
+                          - generic [ref=e1256]:
+                            - button "114 Likes" [ref=e1257]:
+                              - generic [ref=e1261]: "114"
+                            - button "Dislike" [ref=e1262]
+                          - link "Start the conversation" [ref=e1267]:
+                            - /url: https://www.msn.com/en-in/news/other/fact-check-sara-tendulkar-to-marry-sunny-deol-s-son-rajveer-deol-here-s-the-truth/ar-AA2i1Zrs#comments
+                            - button "Start the conversation" [ref=e1268]
+                    - generic [ref=e1271]:
+                      - button "Hide this story" [ref=e1272]
+                      - button "See more" [ref=e1274]
+                - article "Couple renovating their kitchen discovers hidden 17th century treasure beneath the floor" [ref=e1276] [cursor=pointer]:
+                  - generic [ref=e1278]:
+                    - generic [ref=e1280]:
+                      - generic [ref=e1281]:
+                        - generic [ref=e1282]: The Times of India
+                        - link "Couple renovating their kitchen discovers hidden 17th century treasure beneath the floor, The Times of India" [ref=e1286]:
+                          - /url: https://www.msn.com/en-in/news/other/couple-renovating-their-kitchen-discovers-hidden-17th-century-treasure-beneath-the-floor/ar-AA23loCc
+                          - text: Couple renovating their kitchen discovers hidden 17th century treasure beneath the floor
+                      - generic "Couple renovating their kitchen discovers hidden 17th century treasure beneath the floor" [ref=e1290]:
+                        - generic [ref=e1292]:
+                          - generic [ref=e1293]:
+                            - button "205 Likes" [ref=e1294]:
+                              - generic [ref=e1298]: "205"
+                            - button "Dislike" [ref=e1299]
+                          - link "Start the conversation" [ref=e1304]:
+                            - /url: https://www.msn.com/en-in/news/other/couple-renovating-their-kitchen-discovers-hidden-17th-century-treasure-beneath-the-floor/ar-AA23loCc#comments
+                            - button "Start the conversation" [ref=e1305]
+                    - generic [ref=e1308]:
+                      - button "Hide this story" [ref=e1309]
+                      - button "See more" [ref=e1311]
+                - 'article "Ramayana box office collection day 18: Ranbir Kapoor''s epic refuses to hold back post festive period" [ref=e1313] [cursor=pointer]':
+                  - generic [ref=e1315]:
+                    - generic [ref=e1317]:
+                      - generic [ref=e1318]:
+                        - generic [ref=e1319]:
+                          - generic [ref=e1320]: The Daily Jagran
+                          - generic [aria-hidden] [ref=e1323]: ·
+                          - generic [ref=e1324]: 3d
+                        - 'link "Ramayana box office collection day 18: Ranbir Kapoor''s epic refuses to hold back post festive period, The Daily Jagran" [ref=e1325]':
+                          - /url: https://www.msn.com/en-in/entertainment/movies/ramayana-box-office-collection-day-18-ranbir-kapoor-s-epic-refuses-to-hold-back-post-festive-period/ar-AA2hZWWj
+                          - text: "Ramayana box office collection day 18: Ranbir Kapoor's epic refuses to hold back post festive period"
+                      - 'generic "Ramayana box office collection day 18: Ranbir Kapoor''s epic refuses to hold back post festive period" [ref=e1329]':
+                        - generic [ref=e1331]:
+                          - generic [ref=e1332]:
+                            - button "250 Likes" [ref=e1333]:
+                              - generic [ref=e1337]: "250"
+                            - button "Dislike" [ref=e1338]
+                          - link "View comments 3 Comment" [ref=e1343]:
+                            - /url: https://www.msn.com/en-in/entertainment/movies/ramayana-box-office-collection-day-18-ranbir-kapoor-s-epic-refuses-to-hold-back-post-festive-period/ar-AA2hZWWj#comments
+                            - button "View comments 3 Comment" [ref=e1344]
+                            - generic [aria-hidden] [ref=e1347]: "3"
+                    - generic [ref=e1348]:
+                      - button "Hide this story" [ref=e1349]
+                      - button "See more" [ref=e1351]
+                - article "What causes botched plastic surgery results?" [ref=e1353] [cursor=pointer]:
+                  - generic [ref=e1355]:
+                    - button "Play video preview" [ref=e1360]
+                    - generic [ref=e1362]:
+                      - generic [ref=e1363]:
+                        - generic [ref=e1364]:
+                          - generic [ref=e1365]: Doctor Youn
+                          - generic [aria-hidden] [ref=e1368]: ·
+                          - generic [ref=e1369]: 1w
+                        - link "What causes botched plastic surgery results?, Doctor Youn" [ref=e1370]:
+                          - /url: https://www.msn.com/en-in/lifestyle/other/what-causes-botched-plastic-surgery-results/vi-AA2hE3Xv
+                          - text: What causes botched plastic surgery results?
+                      - generic "What causes botched plastic surgery results?" [ref=e1374]:
+                        - generic [ref=e1376]:
+                          - generic [ref=e1377]:
+                            - button "9 Likes" [ref=e1378]:
+                              - generic [ref=e1382]: "9"
+                            - button "Dislike" [ref=e1383]
+                          - link "View comments 1 Comment" [ref=e1388]:
+                            - /url: https://www.msn.com/en-in/lifestyle/other/what-causes-botched-plastic-surgery-results/vi-AA2hE3Xv#comments
+                            - button "View comments 1 Comment" [ref=e1389]
+                            - generic [aria-hidden] [ref=e1392]: "1"
+                    - generic [ref=e1393]:
+                      - button "Hide this story" [ref=e1394]
+                      - button "See more" [ref=e1396]
+              - generic [ref=e1398]:
+                - article "Women say great ex-husbands do this" [ref=e1399] [cursor=pointer]:
+                  - generic [ref=e1401]:
+                    - button "Play video preview" [ref=e1406]
+                    - generic [ref=e1408]:
+                      - generic [ref=e1409]:
+                        - generic [ref=e1410]: Family Feud
+                        - link "Women say great ex-husbands do this, Family Feud" [ref=e1414]:
+                          - /url: https://www.msn.com/en-in/news/other/women-say-great-ex-husbands-do-this/vi-AA2giXA8
+                          - text: Women say great ex-husbands do this
+                      - generic "Women say great ex-husbands do this" [ref=e1418]:
+                        - generic [ref=e1420]:
+                          - generic [ref=e1421]:
+                            - button "8 Likes" [ref=e1422]:
+                              - generic [ref=e1426]: "8"
+                            - button "Dislike" [ref=e1427]
+                          - link "Start the conversation" [ref=e1432]:
+                            - /url: https://www.msn.com/en-in/news/other/women-say-great-ex-husbands-do-this/vi-AA2giXA8#comments
+                            - button "Start the conversation" [ref=e1433]
+                    - generic [ref=e1436]:
+                      - button "Hide this story" [ref=e1437]
+                      - button "See more" [ref=e1439]
+                - 'article "Vitamin B12 deficiency: The hidden cause of fatigue and numbness" [ref=e1441] [cursor=pointer]':
+                  - generic [ref=e1443]:
+                    - generic [ref=e1445]:
+                      - generic [ref=e1446]:
+                        - generic [ref=e1447]: Times Now
+                        - 'link "Vitamin B12 deficiency: The hidden cause of fatigue and numbness, Times Now" [ref=e1451]':
+                          - /url: https://www.msn.com/en-in/health/nutrition/vitamin-b12-deficiency-the-hidden-cause-of-fatigue-and-numbness/ar-AA1YBYg1
+                          - text: "Vitamin B12 deficiency: The hidden cause of fatigue and numbness"
+                      - 'generic "Vitamin B12 deficiency: The hidden cause of fatigue and numbness" [ref=e1455]':
+                        - generic [ref=e1457]:
+                          - generic [ref=e1458]:
+                            - button "162 Likes" [ref=e1459]:
+                              - generic [ref=e1463]: "162"
+                            - button "Dislike" [ref=e1464]
+                          - link "Start the conversation" [ref=e1469]:
+                            - /url: https://www.msn.com/en-in/health/nutrition/vitamin-b12-deficiency-the-hidden-cause-of-fatigue-and-numbness/ar-AA1YBYg1#comments
+                            - button "Start the conversation" [ref=e1470]
+                    - generic [ref=e1473]:
+                      - button "Hide this story" [ref=e1474]
+                      - button "See more" [ref=e1476]
+                - 'article "Epic bridge fight: Furious Five vs. Tai Lung | Kung Fu Panda" [ref=e1478] [cursor=pointer]':
+                  - generic [ref=e1480]:
+                    - button "Play video preview" [ref=e1485]
+                    - generic [ref=e1487]:
+                      - generic [ref=e1488]:
+                        - generic [ref=e1489]:
+                          - generic [ref=e1490]: Popcorn Picks
+                          - generic [aria-hidden] [ref=e1493]: ·
+                          - generic [ref=e1494]: 1w
+                        - 'link "Epic bridge fight: Furious Five vs. Tai Lung | Kung Fu Panda, Popcorn Picks" [ref=e1495]':
+                          - /url: https://www.msn.com/en-in/entertainment/movies/epic-bridge-fight-furious-five-vs-tai-lung-kung-fu-panda/vi-AA2hK7E0
+                          - text: "Epic bridge fight: Furious Five vs. Tai Lung | Kung Fu Panda"
+                      - 'generic "Epic bridge fight: Furious Five vs. Tai Lung | Kung Fu Panda" [ref=e1499]':
+                        - generic [ref=e1501]:
+                          - generic [ref=e1502]:
+                            - button "75 Likes" [ref=e1503]:
+                              - generic [ref=e1507]: "75"
+                            - button "Dislike" [ref=e1508]
+                          - link "Start the conversation" [ref=e1513]:
+                            - /url: https://www.msn.com/en-in/entertainment/movies/epic-bridge-fight-furious-five-vs-tai-lung-kung-fu-panda/vi-AA2hK7E0#comments
+                            - button "Start the conversation" [ref=e1514]
+                    - generic [ref=e1517]:
+                      - button "Hide this story" [ref=e1518]
+                      - button "See more" [ref=e1520]
+                - 'article "Sweet potatoes to amla: 5 foods you should add to your winter diet, according to a nutritionist" [ref=e1522] [cursor=pointer]':
+                  - generic [ref=e1524]:
+                    - generic [ref=e1526]:
+                      - generic [ref=e1527]:
+                        - generic [ref=e1528]:
+                          - generic [ref=e1529]: NDTV
+                          - generic [aria-hidden] [ref=e1532]: ·
+                          - generic [ref=e1533]: 1w
+                        - 'link "Sweet potatoes to amla: 5 foods you should add to your winter diet, according to a nutritionist, NDTV" [ref=e1534]':
+                          - /url: https://www.msn.com/en-in/food-and-drink/healthy-cooking-and-eating/sweet-potatoes-to-amla-5-foods-you-should-add-to-your-winter-diet-according-to-a-nutritionist/ar-AA2hqylY
+                          - text: "Sweet potatoes to amla: 5 foods you should add to your winter diet, according to a nutritionist"
+                      - 'generic "Sweet potatoes to amla: 5 foods you should add to your winter diet, according to a nutritionist" [ref=e1538]':
+                        - generic [ref=e1540]:
+                          - generic [ref=e1541]:
+                            - button "72 Likes" [ref=e1542]:
+                              - generic [ref=e1546]: "72"
+                            - button "Dislike" [ref=e1547]
+                          - link "Start the conversation" [ref=e1552]:
+                            - /url: https://www.msn.com/en-in/food-and-drink/healthy-cooking-and-eating/sweet-potatoes-to-amla-5-foods-you-should-add-to-your-winter-diet-according-to-a-nutritionist/ar-AA2hqylY#comments
+                            - button "Start the conversation" [ref=e1553]
+                    - generic [ref=e1556]:
+                      - button "Hide this story" [ref=e1557]
+                      - button "See more" [ref=e1559]
+      - contentinfo:
+        - generic [ref=e1562]:
+          - generic [ref=e1563]: © 2026 Microsoft
+          - list [ref=e1564]:
+            - listitem [ref=e1565]:
+              - link "Privacy and Cookies" [ref=e1566] [cursor=pointer]:
+                - /url: //go.microsoft.com/fwlink/?LinkId=521839
+            - listitem [ref=e1567]:
+              - link "Legal" [ref=e1568] [cursor=pointer]:
+                - /url: //go.microsoft.com/fwlink/?LinkID=246338
+            - listitem [ref=e1569]:
+              - link "Advertise" [ref=e1570] [cursor=pointer]:
+                - /url: //go.microsoft.com/fwlink/?linkid=868923
+            - listitem [ref=e1571]:
+              - link "About our ads" [ref=e1572] [cursor=pointer]:
+                - /url: //go.microsoft.com/fwlink/?LinkID=286759
+            - listitem [ref=e1573]:
+              - link "Help" [ref=e1574] [cursor=pointer]:
+                - /url: //support.microsoft.com/topic/82d20721-2d6f-4012-a13d-d1910ccf203f
+            - listitem [ref=e1575]:
+              - link "Feedback" [ref=e1576] [cursor=pointer]:
+                - /url: "#"
+  - dialog "Quick Search"
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | 
+  3  | test('Data Driven Testing Using JSON', async ({ page }) => {
+  4  |     
+  5  |     await page.goto('https://www.bing.com/');
+  6  | 
+  7  |     
+  8  |     await page.locator('textarea[type="search"]').fill('playwright by testers talk');
+  9  |     await page.locator('textarea[type="search"]').press('Enter');
+  10 | 
+  11 |   
+> 12 |     await page.getByRole('link', { name: 'Playwright by Testers Talk☑️' }).first().click();
+     |                                                                                    ^ TimeoutError: locator.click: Timeout 8000ms exceeded.
+  13 | 
+  14 |     await expect(page).toHaveTitle('Playwright by Testers Talk☑️ - YouTube');
+  15 | });
+```

@@ -1,0 +1,704 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Chapter05\02_DataDrivenTestingUsingJSON_Test.spec.ts >> Data Driven Testing Using JSON
+- Location: tests\Chapter05\02_DataDrivenTestingUsingJSON_Test.spec.ts:3:1
+
+# Error details
+
+```
+Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Playwright by Testers Talk - YouTube', exact: true }) resolved to 2 elements:
+    1) <a target="_blank" h="ID=SERP,5627.1" href="https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1">…</a> aka getByRole('list', { name: 'References' }).getByRole('link', { name: 'Playwright by Testers Talk -' })
+    2) <a target="_blank" h="ID=SERP,5209.2" href="https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1">Playwright by Testers Talk - YouTube</a> aka locator('#b_results').getByRole('link', { name: 'Playwright by Testers Talk -' })
+
+Call log:
+  - waiting for getByRole('link', { name: 'Playwright by Testers Talk - YouTube', exact: true })
+
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - button "Skip to content" [ref=f2e3] [cursor=pointer]
+    - button "Accessibility Feedback" [ref=f2e6] [cursor=pointer]
+    - generic [ref=f2e9]:
+      - link [ref=f2e10] [cursor=pointer]:
+        - /url: /?FORM=Z9FD1
+        - heading "Back to Bing search" [level=1] [ref=f2e11]
+      - search [ref=f2e12]:
+        - generic [ref=f2e14] [cursor=pointer]
+        - searchbox "Enter your search here - Search suggestions will show as you type" [ref=f2e17]: playwright by testers talk
+        - generic [ref=f2e19] [cursor=pointer]
+        - button "Search using an image" [ref=f2e24] [cursor=pointer]
+        - button "Search" [ref=f2e26] [cursor=pointer]
+    - complementary "Account Rewards and Preferences" [ref=f2e28]:
+      - button "Microsoft Rewards"
+      - link "Sign in" [ref=f2e29] [cursor=pointer]:
+        - /url: javascript:void(0)
+    - navigation "Search Filter" [ref=f2e31]:
+      - list [ref=f2e32]:
+        - listitem [ref=f2e33]:
+          - link "All" [ref=f2e34] [cursor=pointer]:
+            - /url: /?scope=web&FORM=HDRSC1
+        - listitem [ref=f2e35]:
+          - link "AI Mode" [ref=f2e36] [cursor=pointer]:
+            - /url: /copilotsearch?q=playwright+by+testers+talk&FORM=CSSCOP
+        - listitem [ref=f2e39]:
+          - link "Shopping" [ref=f2e40] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=eb78fa007fdf9dda13731654880cb75586f0dd72bc87a122e550d2ef5fcd156eJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3Nob3AvdG9waWNzP3E9cGxheXdyaWdodCtieSt0ZXN0ZXJzK3RhbGsmRk9STT1TSE9QVEI&ntb=1
+        - listitem [ref=f2e41]:
+          - link "Images" [ref=f2e42] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=be3956ae24c7b6d4b2b9bfb1489c66d91416060ca4d5a2c73e30b840529ab887JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L2ltYWdlcy9zZWFyY2g_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZGT1JNPUhEUlNDMw&ntb=1
+        - listitem [ref=f2e43]:
+          - link "Videos" [ref=f2e44] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=6642118f8569f87b8f507c3d23e2cbbcbb0786a17bef32cee5debbe3c6b3237bJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZGT1JNPUhEUlNDNA&ntb=1
+        - listitem [ref=f2e45]:
+          - link "Maps" [ref=f2e46] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=f0fefc2183ac72daedef025d70e13f926537ee2f0a4c31bc7431c9bd525c9c3fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L21hcHM_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZGT1JNPUhEUlNDNg&ntb=1
+        - listitem [ref=f2e47]:
+          - link "News" [ref=f2e48] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=65e1ee233fb0aa59fb2a71b21f3e4086216e2aff5f320efbfdabddbd9cb66cbcJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L25ld3Mvc2VhcmNoP3E9cGxheXdyaWdodCtieSt0ZXN0ZXJzK3RhbGsmRk9STT1IRFJTQzc&ntb=1
+        - listitem [ref=f2e49]:
+          - button "More" [ref=f2e50] [cursor=pointer]
+  - main "Search Results" [ref=f2e55]:
+    - generic [ref=f2e57]:
+      - generic [aria-hidden] [ref=f2e58]:
+        - generic [ref=f2e59] [cursor=pointer]
+        - generic [ref=f2e61] [cursor=pointer]
+        - generic [ref=f2e63] [cursor=pointer]
+      - text: 45,200 results
+    - generic [ref=f2e65]:
+      - list [ref=f2e66]:
+        - listitem [ref=f2e67]:
+          - generic [ref=f2e69]:
+            - generic [ref=f2e70]:
+              - heading [level=2] [ref=f2e71]:
+                - link "Copilot Search Branding" [ref=f2e72] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=9231546a54089c3f5da7ebbcb9669d018e6b41debedc0870cd3b00bba864ee34JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L2NvcGlsb3RzZWFyY2g_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZmb3JtPUNTQlJBTkQ&ntb=1
+                  - img "Copilot Search Branding" [ref=f2e77]
+              - button "More info about AI summary" [ref=f2e78]
+            - region "Copilot Search" [ref=f2e84]:
+              - generic [ref=f2e85]:
+                - generic [ref=f2e87]:
+                  - generic [ref=f2e92]:
+                    - heading [level=2] [ref=f2e93]:
+                      - strong [ref=f2e94]: “Playwright by Testers Talk” is a YouTube playlist created by the Testers Talk channel (run by Bakkappa N), offering 80+ Playwright tutorials covering JavaScript, TypeScript, API testing, Azure DevOps, and full end‑to‑end automation courses.
+                    - heading "Overview" [level=2] [ref=f2e95]
+                    - paragraph [ref=f2e96]:
+                      - text: Testers Talk is a popular QA/SDET-focused YouTube channel with more than 31K subscribers, providing extensive free courses on automation tools including Playwright, Cypress, Postman, Rest Assured, and more.
+                      - 'link "Sources: YouTube" [ref=f2e97] [cursor=pointer]':
+                        - /url: https://www.bing.com/ck/a?!&&p=5df8dbcfbe159f78ba47175be61b78f3d2d624e9dab22c03207370d979e1a27dJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQHRlc3RlcnN0YWxr&ntb=1
+                        - generic [ref=f2e100]: YouTube
+                    - paragraph [ref=f2e101]:
+                      - text: The
+                      - strong [ref=f2e102]: Playwright by Testers Talk
+                      - text: "playlist includes:"
+                    - list [ref=f2e103]:
+                      - listitem [ref=f2e104]: Full Playwright tutorial courses (JavaScript, TypeScript)
+                      - listitem [ref=f2e105]: Playwright API testing crash courses
+                      - listitem [ref=f2e106]: Playwright vs Cypress vs Selenium comparisons
+                      - listitem [ref=f2e107]: Playwright with Azure DevOps CI/CD
+                      - listitem [ref=f2e108]:
+                        - text: Practical demos (CRM apps, browser automation, reporting)
+                        - 'link "Sources: YouTube" [ref=f2e109] [cursor=pointer]':
+                          - /url: https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1
+                          - generic [ref=f2e112]: YouTube
+                    - heading "Key Playwright Topics Covered" [level=2] [ref=f2e113]
+                    - paragraph [ref=f2e114]: "Based on the Testers Talk practice site and course outlines:"
+                    - list [ref=f2e115]:
+                      - listitem [ref=f2e116]: Playwright architecture & setup
+                      - listitem [ref=f2e117]: Node.js + VS Code installation
+                      - listitem [ref=f2e118]: Folder structure & test explorer
+                      - listitem [ref=f2e119]: Recording tests (Codegen)
+                      - listitem [ref=f2e120]: Running tests on Chrome, Edge, Firefox
+                      - listitem [ref=f2e121]: HTML reports, trace viewer, screenshots
+                      - listitem [ref=f2e122]: Locators, assertions, hooks, annotations
+                      - listitem [ref=f2e123]: IFrames, drag & drop, mouse/keyboard actions
+                      - listitem [ref=f2e124]: Retry, repeat, tags, visual testing
+                      - listitem [ref=f2e125]: Browser context, popups, alerts
+                      - listitem [ref=f2e126]: Parallel execution & Allure reporting
+                      - listitem [ref=f2e127]: Page Object Model
+                      - listitem [ref=f2e128]: Data-driven testing (JSON, CSV, Excel)
+                      - listitem [ref=f2e129]:
+                        - text: API automation (GET, POST, PUT, PATCH, DELETE)
+                        - 'link "Sources: bakkappan.github.io +1" [ref=f2e130] [cursor=pointer]':
+                          - /url: https://www.bing.com/ck/a?!&&p=9e60c9916dd2b213f322dffc854d9ef8fcfd896be5fdc2bd61b70bc8c1fa043fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlLw&ntb=1
+                          - generic [ref=f2e133]: bakkappan.github.io
+                          - generic [ref=f2e134]: "+1"
+                    - heading "GitHub Repositories" [level=2] [ref=f2e135]
+                    - paragraph [ref=f2e136]: "The instructor (Bakkappa N) provides full Playwright source code on GitHub, including:"
+                    - list [ref=f2e137]:
+                      - listitem [ref=f2e138]: Playwright Tutorial Full Course
+                      - listitem [ref=f2e139]: Playwright API Testing Tutorial
+                      - listitem [ref=f2e140]:
+                        - text: Playwright TypeScript Full Course
+                        - 'link "Sources: GitHub" [ref=f2e141] [cursor=pointer]':
+                          - /url: https://www.bing.com/ck/a?!&&p=7ae53393b65ae7151d0adfd94d8b15fdefa536698ddcf3d4ce9efacdb4cc00b3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9naXRodWIuY29tL0Jha2thcHBhTi8&ntb=1
+                          - generic [ref=f2e144]: GitHub
+                    - heading "Where to Access" [level=2] [ref=f2e145]
+                    - list [ref=f2e146]:
+                      - listitem [ref=f2e147]:
+                        - strong [ref=f2e148]: "YouTube Playlist:"
+                        - text: “Playwright by Testers Talk” (82+ videos)
+                      - listitem [ref=f2e149]:
+                        - strong [ref=f2e150]: "Channel:"
+                        - text: Testers Talk (@testerstalk)
+                      - listitem [ref=f2e151]:
+                        - strong [ref=f2e152]: "Practice Site:"
+                        - text: bakkappan.github.io (Playwright playground & course content)
+                      - listitem [ref=f2e153]:
+                        - strong [ref=f2e154]: "GitHub:"
+                        - text: BakkappaN repositories with full Playwright frameworks
+                    - paragraph [ref=f2e155]: This collection is one of the most comprehensive free Playwright learning resources available for QA automation learners.
+                  - button "Show more" [disabled] [ref=f2e161]
+                - generic [ref=f2e165]:
+                  - list "References" [ref=f2e166]:
+                    - listitem [ref=f2e167]:
+                      - link [ref=f2e168] [cursor=pointer]:
+                        - /url: https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1
+                        - generic "Playwright by Testers Talk - YouTube" [ref=f2e169]:
+                          - generic [ref=f2e170]:
+                            - img "YouTube" [ref=f2e171]
+                            - generic [ref=f2e172]: YouTube
+                          - generic [ref=f2e175]: https://www.youtube.com/playlist?list=PLUeDIlio4THEgPRVJRqZRS8uw8hhVNQCM
+                    - listitem [ref=f2e177]:
+                      - link [ref=f2e178] [cursor=pointer]:
+                        - /url: https://www.bing.com/ck/a?!&&p=5df8dbcfbe159f78ba47175be61b78f3d2d624e9dab22c03207370d979e1a27dJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vQHRlc3RlcnN0YWxr&ntb=1
+                        - generic "Testers Talk - YouTube" [ref=f2e179]:
+                          - generic [ref=f2e180]:
+                            - img "YouTube" [ref=f2e181]
+                            - generic [ref=f2e182]: YouTube
+                          - generic [ref=f2e185]: https://www.youtube.com/@testerstalk
+                    - listitem [ref=f2e187]:
+                      - link [ref=f2e188] [cursor=pointer]:
+                        - /url: https://www.bing.com/ck/a?!&&p=9e60c9916dd2b213f322dffc854d9ef8fcfd896be5fdc2bd61b70bc8c1fa043fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlLw&ntb=1
+                        - generic "Testers Talk Practice Site - bakkappan.github.io" [ref=f2e189]:
+                          - generic [ref=f2e190]:
+                            - img "bakkappan.github.io" [ref=f2e191]
+                            - generic [ref=f2e192]: bakkappan.github.io
+                          - generic [ref=f2e195]: https://bakkappan.github.io/Testers-Talk-Practice-Site/
+                  - button "Show all" [ref=f2e197] [cursor=pointer]
+      - list [ref=f2e199]:
+        - listitem [ref=f2e200]:
+          - link "YouTube" [ref=f2e202] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1
+            - img "Global web icon" [ref=f2e206]
+            - generic [ref=f2e207]:
+              - generic [ref=f2e208]: YouTube
+              - generic [ref=f2e209]: https://www.youtube.com › playlist
+          - heading [level=2] [ref=f2e212]:
+            - link "Playwright by Testers Talk - YouTube" [ref=f2e213] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1
+          - paragraph [ref=f2e215]:
+            - text: "Playwright #2 What is Playwright? Advantages & Limitations. Playwright by Testers Talk Playwright tutorial playwright automation …"
+            - link "Read more" [ref=f2e216] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=861452b3b8c1c96dcb2c1e53533fd73bc977140ae05aae0faa7fd3c754903f76JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFZ1BSVkpScVpSUzh1dzhoaFZOUUNN&ntb=1
+        - listitem [ref=f2e217]:
+          - list [ref=f2e218]:
+            - listitem [ref=f2e219]:
+              - generic [ref=f2e220]:
+                - generic [ref=f2e221] [cursor=pointer]:
+                  - generic [ref=f2e222]: Udemy
+                  - generic [ref=f2e226]:
+                    - generic [ref=f2e227]: udemy.com
+                    - button [ref=f2e228]:
+                      - img "About our ads" [ref=f2e230]
+                - heading [level=2] [ref=f2e231]:
+                  - link "Playwright Testing Online - Enroll Now & Start Learning" [ref=f2e232] [cursor=pointer]:
+                    - /url: https://www.bing.com/aclk?ld=e8HgU3VRE6K9eXG03EMkJxCTVUCUz7tPjVML8q2Ni2ted-D4Bhu8J4s-LMVKt5OCVG0USqHeSRleMryEuE_1KzWaj0f163NZQSkViszLdR7TQBw7oMnl-31yhr3XSQSpg6FTmX0Jr60m3qlcfriolnZezCNFqoNIF3INdQ4dtMXiL8RXFWjNgQ7VWoSDiVP-qceNiWVOHDWMruJWBWjCghazb2iMg&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmY291cnNlJTJmcGxheXdyaWdodC10ZXN0aW5nLXR1dG9yaWFsJTJmJTNmdXRtX2NhbXBhaWduJTNkQkctU2VhcmNoX0RTQV9CZXRhX1Byb2ZfbGEuRU5fY2MuSW5kaWElMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwYWlkLXNlYXJjaCUyNnBvcnRmb2xpbyUzZEJpbmctSW5kaWElMjZ1dG1fYXVkaWVuY2UlM2RteCUyNnV0bV90YWN0aWMlM2RuYiUyNnV0bV90ZXJtJTNkXy5fYWdfMTMyNzExMjkyMzEzNjAyOV8uX2FkX18uX2t3X0lUJTI1MjBlbiUyNnV0bV9jb250ZW50JTNkbyUyNmZ1bm5lbCUzZCUyNnRlc3QlM2QlMjZ1dG1fY2FtcGFpZ25faWQlM2Q2Mzg1OTYxODclMjZtc2Nsa2lkJTNkMTVkNzZjZTJhYjJlMTMxM2JhMWUwN2U1NzZkYmYzYzY&rlid=15d76ce2ab2e1313ba1e07e576dbf3c6&ntb=1
+                - generic [ref=f2e233]:
+                  - generic [ref=f2e234]:
+                    - generic [ref=f2e235]: Sponsored
+                    - text: Shop thousands of high-quality on-demand online courses. 30-day satisfaction guarantee. Learn online at your own pace. Start today with a special offer.
+                  - generic [ref=f2e238]:
+                    - strong [ref=f2e239]: "Site visitors:"
+                    - text: Over 100K in the past month
+                  - paragraph [ref=f2e240]: Authentic Exam Practice · Cut Cost with HLS · Prepare Effectively
+                - list "Please use arrow keys to navigate" [ref=f2e247]:
+                  - listitem [ref=f2e248] [cursor=pointer]:
+                    - link "Online Beginner Courses" [ref=f2e250]:
+                      - /url: https://www.bing.com/aclk?ld=e8gEYWSjn0MoYzQVVCUCNv7TVUCUwydfk28J9u4sh24v-W3hI6hniwtUSJNDWDMo0JPvhB0in6sgn3rYD4pMAjx75PPex5zg9JKhpIwZvj5fHJFMLJ9sQdfaER6E72RwJrI43e807QNtHf-tugOuYAXHPQmXev9sS9zJ6rf8Tvf20_i0z2nladj1md_s3BHgwNMd2ZfqMLjozmGhsW_V1BhvLmXdc96W8M1Cz_iYo1HT5LF6kh&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmY291cnNlJTJmci1wcm9ncmFtbWluZyUyZiUzZm1zY2xraWQlM2Q0MmE0ZDJlNWY1NzcxNzJhZDIzM2I5ZTIyODgyOTg2ZSUyNnV0bV9jYW1wYWlnbiUzZEJHLVNlYXJjaF9EU0FfQmV0YV9Qcm9mX2xhLkVOX2NjLkluZGlhJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcGFpZC1zZWFyY2glMjZwb3J0Zm9saW8lM2RCaW5nLUluZGlhJTI2dXRtX2F1ZGllbmNlJTNkbXglMjZ1dG1fdGFjdGljJTNkbmIlMjZ1dG1fdGVybSUzZF8uX2FnXzEzMjcxMTI5MjMxMzYwMjlfLl9hZF9fLl9rd19JVCUyNTIwZW4lMjZ1dG1fY29udGVudCUzZG8lMjZmdW5uZWwlM2QlMjZ0ZXN0JTNkJTI2dXRtX2NhbXBhaWduX2lkJTNkNjM4NTk2MTg3&rlid=42a4d2e5f577172ad233b9e22882986e&ntb=1
+                  - listitem [ref=f2e252] [cursor=pointer]:
+                    - link "138 Coding Exercises" [ref=f2e254]:
+                      - /url: https://www.bing.com/aclk?ld=e8yzvwDf_DY4ZgOJgv8GYZnDVUCUx6XWXO7BKPY6-dA1op0WFmVwdjstQl3X-94LTTgQ_dGX9YN68ctu4Q3PhUKzIDyiXgZDbv55R2lYLFmViZTervSlnyLoZZED4-VWhvwPspHz5XOY7R2N2aPdakwIe_Rt9AudHHU3f2dZU3jS9qTfEH2iKvcaypy8MtnpOT1ED4DNzz15I7K9SH5OfEssVrmJlk2XlFclYXMJPNlU7jv-25&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmY291cnNlJTJmdGhlLWRhdGEtc2NpZW5jZS1jb3Vyc2UtY29tcGxldGUtZGF0YS1zY2llbmNlLWJvb3RjYW1wJTJmJTNmbXNjbGtpZCUzZDRkOWFmNTRiYTgwNjFlNzZmZmM3OWU0Yzc1ZjM4YTI2JTI2dXRtX2NhbXBhaWduJTNkQkctU2VhcmNoX0RTQV9CZXRhX1Byb2ZfbGEuRU5fY2MuSW5kaWElMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwYWlkLXNlYXJjaCUyNnBvcnRmb2xpbyUzZEJpbmctSW5kaWElMjZ1dG1fYXVkaWVuY2UlM2RteCUyNnV0bV90YWN0aWMlM2RuYiUyNnV0bV90ZXJtJTNkXy5fYWdfMTMyNzExMjkyMzEzNjAyOV8uX2FkX18uX2t3X0lUJTI1MjBlbiUyNnV0bV9jb250ZW50JTNkbyUyNmZ1bm5lbCUzZCUyNnRlc3QlM2QlMjZ1dG1fY2FtcGFpZ25faWQlM2Q2Mzg1OTYxODc&rlid=4d9af54ba8061e76ffc79e4c75f38a26&ntb=1
+                  - listitem [ref=f2e256] [cursor=pointer]:
+                    - link "AI Courses" [ref=f2e258]:
+                      - /url: https://www.bing.com/aclk?ld=e8Hh_1Iyq-l9L1tL-2f0MrVTVUCUzV35g07YuycWuwpyFJZLzmRvYXK--Gy_I8wuXPHVXQ1iV8CLySbzFC90eVFbmeuFQlBWPChnWFiWpZw7J7kgRYojfuNefrLRTfvpvLhu4sINanViW7gi1aMUK3aKk0W-cpbxerAaNwVc_vSKHXpWSGRPUjQBMG0nJKMRE6eB5n5AdgDrXPBoJ-33xGO3kSvd-A4PIYTcOjcGuAw2EYuI2K&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmdG9waWMlMmZhcnRpZmljaWFsLWludGVsbGlnZW5jZSUyZiUzZnV0bV9jYW1wYWlnbiUzZEJHLVNlYXJjaF9EU0FfQmV0YV9Qcm9mX2xhLkVOX2NjLkluZGlhJTI2dXRtX3NvdXJjZSUzZGJpbmclMjZ1dG1fbWVkaXVtJTNkcGFpZC1zZWFyY2glMjZwb3J0Zm9saW8lM2RCaW5nLUluZGlhJTI2dXRtX2F1ZGllbmNlJTNkbXglMjZ1dG1fdGFjdGljJTNkbmIlMjZ1dG1fdGVybSUzZF8uX2FnXzEzMjcxMTI5MjMxMzYwMjlfLl9hZF9fLl9rd19JVCUyNTIwZW4lMjZ1dG1fY29udGVudCUzZG8lMjZmdW5uZWwlM2QlMjZ0ZXN0JTNkJTI2dXRtX2NhbXBhaWduX2lkJTNkNjM4NTk2MTg3JTI2bXNjbGtpZCUzZDE3OGIxNDcxZGNiNzFjMDU4ZDRhN2Y3NjAxNDJiNTI2&rlid=178b1471dcb71c058d4a7f760142b526&ntb=1
+                  - listitem [ref=f2e260] [cursor=pointer]:
+                    - link "Browse Free Courses" [ref=f2e262]:
+                      - /url: https://www.bing.com/aclk?ld=e8Fp8mSo8YQJqicsjXYHRelDVUCUxXY_9A5jXqu6ewl9erECTeDohkqZy5ddtoSBd0kd3nNVdGsrsNEJFtKNbJQqUwR8gZwjwMlsyrDhqMf3ixowTqPIgTJ-PyKU9FaNA4ETBKqpy8YnRa1YVfXX2actL5h-hQ5S07UlejoMwIq777oKJdt_prRoWhsSvVtv1SZSFa84UFK-KuHAfQLVy-4GinmWGOSkHBqqI325ywU8bGAFLf&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmY291cnNlcyUyZmZyZWUlMmYlM2Z1dG1fY2FtcGFpZ24lM2RCRy1TZWFyY2hfRFNBX0JldGFfUHJvZl9sYS5FTl9jYy5JbmRpYSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZHBhaWQtc2VhcmNoJTI2cG9ydGZvbGlvJTNkQmluZy1JbmRpYSUyNnV0bV9hdWRpZW5jZSUzZG14JTI2dXRtX3RhY3RpYyUzZG5iJTI2dXRtX3Rlcm0lM2RfLl9hZ18xMzI3MTEyOTIzMTM2MDI5Xy5fYWRfXy5fa3dfSVQlMjUyMGVuJTI2dXRtX2NvbnRlbnQlM2RvJTI2ZnVubmVsJTNkJTI2dGVzdCUzZCUyNnV0bV9jYW1wYWlnbl9pZCUzZDYzODU5NjE4NyUyNm1zY2xraWQlM2QwOWI3YjIwOTAyOTMxOWY3OWFjYmQ5MGVkZjY2OTgwMw&rlid=09b7b209029319f79acbd90edf669803&ntb=1
+                  - listitem [ref=f2e264] [cursor=pointer]:
+                    - link "Trending New Courses" [ref=f2e266]:
+                      - /url: https://www.bing.com/aclk?ld=e8192Tvs21-EN-5QnOLNgXYTVUCUyxHpgOeAkNn-5UwMK0NZDFwvIdeAEoTN00fNBuwJHUdi-1YMskbydMUsqablxv3sF6spho2t1TAz5AxZ8M1-1m6HhEVH13rE_I7bAd9-1wm3tmdyJxXWbttEOjRCGMNv_s6ombOQec_HW8zoZb3l6huDRuT5t-u5KkW5xhcZ-EnaazVPPsGocLFr5nuFJztHVTD3gO3FqEu424WJuFPZJa&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmZmVhdHVyZWQtdG9waWNzJTJmJTNmdXRtX2NhbXBhaWduJTNkQkctU2VhcmNoX0RTQV9CZXRhX1Byb2ZfbGEuRU5fY2MuSW5kaWElMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwYWlkLXNlYXJjaCUyNnBvcnRmb2xpbyUzZEJpbmctSW5kaWElMjZ1dG1fYXVkaWVuY2UlM2RteCUyNnV0bV90YWN0aWMlM2RuYiUyNnV0bV90ZXJtJTNkXy5fYWdfMTMyNzExMjkyMzEzNjAyOV8uX2FkX18uX2t3X0lUJTI1MjBlbiUyNnV0bV9jb250ZW50JTNkbyUyNmZ1bm5lbCUzZCUyNnRlc3QlM2QlMjZ1dG1fY2FtcGFpZ25faWQlM2Q2Mzg1OTYxODclMjZtc2Nsa2lkJTNkM2VlYjVkYTY2ODE3MTNiYzhlNWMzNmExYjVlMmJkNmY&rlid=3eeb5da6681713bc8e5c36a1b5e2bd6f&ntb=1
+                  - listitem [ref=f2e268] [cursor=pointer]:
+                    - link "English Language Course" [ref=f2e270]:
+                      - /url: https://www.bing.com/aclk?ld=e8NVzqzXZdDm1MX_28bV2FtjVUCUzuDwLDYAdUTZgycfqejFKBLNGQ9heRJaI-By_zvIx5tTISjSSLaHtIaYikZhVJbO5iCjW49hHGt7rCOMCJB8acp6wPuUYmxH69u26xxwy4be-scIak0v0NnKQ7QF3UM_5Kmf7iQDQuEOevTPeAXEV2NCFej6gyqYKGqb0r1HCf1A3ZsNG3JrVClW_DzTkeZLR9Unqfa4UNCqrO6u1-Rc9D&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmdG9waWMlMmZlbmdsaXNoLWxhbmd1YWdlJTJmJTNmbXNjbGtpZCUzZDY5Mzg0YWZmNDk0NzEwMTlmZGE2MjFmODk0YjIwZDJmJTI2dXRtX2NhbXBhaWduJTNkQkctU2VhcmNoX0RTQV9CZXRhX1Byb2ZfbGEuRU5fY2MuSW5kaWElMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwYWlkLXNlYXJjaCUyNnBvcnRmb2xpbyUzZEJpbmctSW5kaWElMjZ1dG1fYXVkaWVuY2UlM2RteCUyNnV0bV90YWN0aWMlM2RuYiUyNnV0bV90ZXJtJTNkXy5fYWdfMTMyNzExMjkyMzEzNjAyOV8uX2FkX18uX2t3X0lUJTI1MjBlbiUyNnV0bV9jb250ZW50JTNkbyUyNmZ1bm5lbCUzZCUyNnRlc3QlM2QlMjZ1dG1fY2FtcGFpZ25faWQlM2Q2Mzg1OTYxODc&rlid=69384aff49471019fda621f894b20d2f&ntb=1
+                  - listitem [ref=f2e272] [cursor=pointer]:
+                    - link "15 Coding Exercises" [ref=f2e274]:
+                      - /url: https://www.bing.com/aclk?ld=e8lOP651KXH-1ADibVx6AZLzVUCUyL2HDhu-Oc5mTM-VwNBtb9kWb3PRYhIBqjK7jND9sbQD2xVfWhoFDk-YWSgq19P7rzJ8WtyWznDHw_7fBDMAkomkitVAT6UhkvjRjGFt-4XgBYSghJd-yyWim2xl9-fJ5P-5y64M3-OIi7fMjG4L2v6hf3vkKE7Nt9FpQkevZTpOZxqHa5aL492V03n8teQewkzyb9Tnvk_odyGDzXnXcx&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmY291cnNlJTJmcmVhY3QtdGhlLWNvbXBsZXRlLWd1aWRlLWluY2wtcmVkdXglMmYlM2Ztc2Nsa2lkJTNkYWMzYWRmZTI3MTU3MTlmMzA2ZjNiNGU1YWNhMjhkMzUlMjZ1dG1fY2FtcGFpZ24lM2RCRy1TZWFyY2hfRFNBX0JldGFfUHJvZl9sYS5FTl9jYy5JbmRpYSUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX21lZGl1bSUzZHBhaWQtc2VhcmNoJTI2cG9ydGZvbGlvJTNkQmluZy1JbmRpYSUyNnV0bV9hdWRpZW5jZSUzZG14JTI2dXRtX3RhY3RpYyUzZG5iJTI2dXRtX3Rlcm0lM2RfLl9hZ18xMzI3MTEyOTIzMTM2MDI5Xy5fYWRfXy5fa3dfSVQlMjUyMGVuJTI2dXRtX2NvbnRlbnQlM2RvJTI2ZnVubmVsJTNkJTI2dGVzdCUzZCUyNnV0bV9jYW1wYWlnbl9pZCUzZDYzODU5NjE4Nw&rlid=ac3adfe2715719f306f3b4e5aca28d35&ntb=1
+                  - listitem [ref=f2e276] [cursor=pointer]:
+                    - link "ChatGPT Courses" [ref=f2e278]:
+                      - /url: https://www.bing.com/aclk?ld=e8Ke5bC1O1PgM7nUE1We7IFDVUCUxFWE8rDJrAQeIsgIsUPCx4vqG1Zf-hRRfjOhHgQy6YDsmRPHGLSJH3ExFoYFA9atMTAFNKAcsAyOAbDbpLBqYDHL6JfVeoJXQeG675ddDsJlVBrytCmgJHVV1M4Xg9G4e3AnnbcsxGEPWrvv38qmJNhJl4cbRzIzSYiAfpoQUSgZOW0pGILH7Q93G8LsMo97yPFJ5KikmSESAvs4DBkXQN&u=aHR0cHMlM2ElMmYlMmZ3d3cudWRlbXkuY29tJTJmdG9waWMlMmZjaGF0Z3B0JTJmJTNmdXRtX2NhbXBhaWduJTNkQkctU2VhcmNoX0RTQV9CZXRhX1Byb2ZfbGEuRU5fY2MuSW5kaWElMjZ1dG1fc291cmNlJTNkYmluZyUyNnV0bV9tZWRpdW0lM2RwYWlkLXNlYXJjaCUyNnBvcnRmb2xpbyUzZEJpbmctSW5kaWElMjZ1dG1fYXVkaWVuY2UlM2RteCUyNnV0bV90YWN0aWMlM2RuYiUyNnV0bV90ZXJtJTNkXy5fYWdfMTMyNzExMjkyMzEzNjAyOV8uX2FkX18uX2t3X0lUJTI1MjBlbiUyNnV0bV9jb250ZW50JTNkbyUyNmZ1bm5lbCUzZCUyNnRlc3QlM2QlMjZ1dG1fY2FtcGFpZ25faWQlM2Q2Mzg1OTYxODclMjZtc2Nsa2lkJTNkODJjODhlNDQxYzcwMWYyMzEyNmRlNTQzYzE4NTc1ZWU&rlid=82c88e441c701f23126de543c18575ee&ntb=1
+        - listitem [ref=f2e280]:
+          - generic [ref=f2e282]:
+            - heading [level=2] [ref=f2e284]:
+              - link "Videos of Playwright By Testers Talk" [ref=f2e285] [cursor=pointer]:
+                - /url: https://www.bing.com/ck/a?!&&p=4c67367224490bf1e01efae7446fdd7d362f3d37c45227cb18d60444f26c540cJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZxcHZ0PXBsYXl3cmlnaHQrYnkrdGVzdGVycyt0YWxrJkZPUk09VkRSRQ&ntb=1
+            - list "Please use arrow keys to navigate" [ref=f2e296]:
+              - listitem [ref=f2e297]:
+                - link "Testers Talk" [ref=f2e298] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=e81d361b9316e2b8e005b0d6f36a4ef635a81292e934483e3b0687ccbd9b54b2JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1UZXN0ZXJzK1RhbGsmJkZPUk09VkFSU1FQ&ntb=1
+              - listitem [ref=f2e301]:
+                - link "Full-Course" [ref=f2e302] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=036d2e20dbb9b7edf4e359942a582635e85bad43f8cf81a779eecb31706de17eJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K0Z1bGwtQ291cnNlJiZGT1JNPVZBUlNRUA&ntb=1
+                  - generic "Playwright Full-Course" [ref=f2e304]: Full-Course
+              - listitem [ref=f2e305]:
+                - link "Testing Tutorial" [ref=f2e306] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=1ab03477f300395940539111b6f81717ccb70a714cda78bb36a6c311f09b4143JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K1Rlc3RpbmcrVHV0b3JpYWwmJkZPUk09VkFSU1FQ&ntb=1
+                  - generic "Playwright Testing Tutorial" [ref=f2e308]: Testing Tutorial
+              - listitem [ref=f2e309]:
+                - link "Play Right in Hindi" [ref=f2e310] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=814b5b818cab3bd47a72ea2c165f4c67eb5b9fb4e505830b8be420f60b4a1e1bJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5K1JpZ2h0K2luK0hpbmRpJiZGT1JNPVZBUlNRUA&ntb=1
+              - listitem [ref=f2e313]:
+                - link "Test" [ref=f2e314] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=8b2778436cdf7ca17c40f97fe794e24e232756067a03d5212ce72f449e386e28JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K1Rlc3QmJkZPUk09VkFSU1FQ&ntb=1
+                  - generic "Playwright Test" [ref=f2e316]: Test
+              - listitem [ref=f2e317]:
+                - link "Automation Reporting" [ref=f2e318] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=9cbaea98895869b8583714f83ae476e84930c70f0df27db8eb8a5e3f48d552ecJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K0F1dG9tYXRpb24rUmVwb3J0aW5nJiZGT1JNPVZBUlNRUA&ntb=1
+                  - generic "Playwright Automation Reporting" [ref=f2e320]: Automation Reporting
+              - listitem [ref=f2e321]:
+                - link "Playwright Automation Framework" [ref=f2e322] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=921589911758048f1f9c6160fbf12ee95b20cf763d0cc7e31074fa1ef24a23b1JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K0F1dG9tYXRpb24rRnJhbWV3b3JrJiZGT1JNPVZBUlNRUA&ntb=1
+              - listitem [ref=f2e325]:
+                - link "TypeScript" [ref=f2e326] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=ee924d0df08f290a59e56651b134d14937ddf00779a489421658098798d833eeJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K3dpdGgrVHlwZVNjcmlwdCYmRk9STT1WQVJTUVA&ntb=1
+                  - generic "Playwright with TypeScript" [ref=f2e328]: TypeScript
+              - listitem [ref=f2e329]:
+                - link "Course" [ref=f2e330] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=af57e07700abda033ed37b775f89e976b43cd81dad11b79eb97a6ea7031a9e5bJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K0NvdXJzZSYmRk9STT1WQVJTUVA&ntb=1
+                  - generic "Playwright Course" [ref=f2e332]: Course
+              - listitem [ref=f2e333]:
+                - link "Using Java" [ref=f2e334] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=bb9d2d717c1cea3eadca6920ec21bdbedb119cf5e822f1f9efa6d33e28d7e648JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9zZWFyY2g_cT1QbGF5d3JpZ2h0K0ZyYW1ld29yaytVc2luZytKYXZhJiZGT1JNPVZBUlNRUA&ntb=1
+                  - generic "Playwright Framework Using Java" [ref=f2e336]: Using Java
+            - generic [ref=f2e338]:
+              - 'link "Playwright TypeScript #5 Playwright Architecture | Playwright Testing Tutorial from YouTube · Duration: 2 minutes 17 seconds · 2.4K views · uploaded on Mar 12, 2025 · uploaded by Testers Talk · Click to play. · Playwright TypeScript #5 Playwright Architecture | Playwright Testing Tutorial: Playwright enables reliable end-to-end testing for modern web apps. Playwright is an open-source automation library for browser testing. Playwright provides the ability to automate browser tasks in Chromium, Firefox and WebKit with a single API 💥 Playwright ..." [ref=f2e341] [cursor=pointer]':
+                - /url: https://www.bing.com/ck/a?!&&p=6d9fd72d7082460f8e552365acf7db9709ea7990a25706fe6a93803e04a8ef61JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9yaXZlcnZpZXcvcmVsYXRlZHZpZGVvP3E9cGxheXdyaWdodCtieSt0ZXN0ZXJzK3RhbGsmbWlkPTkzOTE1NEM2REYwNEZDMjE2NDdBOTM5MTU0QzZERjA0RkMyMTY0N0EmY2h1cmw9aHR0cHMlM2ElMmYlMmZ3d3cueW91dHViZS5jb20lMmZjaGFubmVsJTJmVUN1dFFqSzVONnpJVC12WHFYYTRXSTBBJkZPUk09VklSRQ&ntb=1
+                - generic [ref=f2e342]:
+                  - generic [ref=f2e343]:
+                    - 'img "Playwright TypeScript #5 Playwright Architecture | Playwright Testing Tutorial" [ref=f2e345]'
+                    - generic [ref=f2e348]: 2:17
+                  - generic [ref=f2e352]:
+                    - 'generic "Playwright TypeScript #5 Playwright Architecture | Playwright Testing Tutorial" [ref=f2e353]':
+                      - strong [ref=f2e354]: Playwright
+                      - text: "TypeScript #5"
+                      - strong [ref=f2e355]: Playwright
+                      - text: Architecture |
+                      - strong [ref=f2e356]: Playwright
+                      - text: Testing Tutorial
+                    - generic [ref=f2e357]:
+                      - generic [ref=f2e358]:
+                        - img "Video source site" [ref=f2e359]
+                        - text: YouTube · Testers Talk
+                      - generic [ref=f2e360]: 2.4K views · Mar 12, 2025
+              - 'link "Playwright TypeScript #65 Page Object Model Design Pattern with Playwright TypeScript from YouTube · Duration: 30 minutes 55 seconds · 3K views · uploaded on Aug 15, 2025 · uploaded by Testers Talk · Click to play. · Playwright TypeScript #65 Page Object Model Design Pattern with Playwright TypeScript | Playwright Automation Tutorial: Playwright Testing Tutorial: Playwright enables reliable end-to-end testing for modern web apps. Playwright is an open-source automation library for browser testing. Playwright provides the ability to automate browser tasks in ..." [ref=f2e363] [cursor=pointer]':
+                - /url: https://www.bing.com/ck/a?!&&p=f061361112de0200fb97d57450d54a47d8b4f69518bb92909535a46675253e3fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9yaXZlcnZpZXcvcmVsYXRlZHZpZGVvP3E9cGxheXdyaWdodCtieSt0ZXN0ZXJzK3RhbGsmbWlkPUFGQUMzMkZGRjI4NEZGNkYxMDYzQUZBQzMyRkZGMjg0RkY2RjEwNjMmY2h1cmw9aHR0cHMlM2ElMmYlMmZ3d3cueW91dHViZS5jb20lMmZjaGFubmVsJTJmVUN1dFFqSzVONnpJVC12WHFYYTRXSTBBJkZPUk09VklSRQ&ntb=1
+                - generic [ref=f2e364]:
+                  - generic [ref=f2e365]:
+                    - 'img "Playwright TypeScript #65 Page Object Model Design Pattern with Playwright TypeScript" [ref=f2e367]'
+                    - generic [ref=f2e370]: 30:55
+                  - generic [ref=f2e374]:
+                    - 'generic "Playwright TypeScript #65 Page Object Model Design Pattern with Playwright TypeScript" [ref=f2e375]':
+                      - strong [ref=f2e376]: Playwright
+                      - text: "TypeScript #65 Page Object Model Design Pattern with"
+                      - strong [ref=f2e377]: Playwright
+                      - text: TypeScript
+                    - generic [ref=f2e378]:
+                      - generic [ref=f2e379]:
+                        - img "Video source site" [ref=f2e380]
+                        - text: YouTube · Testers Talk
+                      - generic [ref=f2e381]: 3K views · Aug 15, 2025
+              - 'link "Playwright Automation Interview for Testers | QA Automation Interview | Playwright Tutorial from YouTube · Duration: 35 minutes 14 seconds · 6.6K views · uploaded on 1 month ago · uploaded by RD Automation Learning · Click to play. · 🚀 Stay Relevant: Playwright + AI for QA Engineers https://topmate.io/rd_automation_learning/2350895 Playwright hiring is growing rapidly! In this video, we conduct a real-time Playwright automation mock interview designed for QA Engineers, Automation Testers, and SDET professionals preparing for automation testing interviews. If you''re ..." [ref=f2e384] [cursor=pointer]':
+                - /url: https://www.bing.com/ck/a?!&&p=aeb8e4e53fd02a1d1bc90cf96cb9d909a9b2b9606670c077bfff9da59e2c4025JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3ZpZGVvcy9yaXZlcnZpZXcvcmVsYXRlZHZpZGVvP3E9cGxheXdyaWdodCtieSt0ZXN0ZXJzK3RhbGsmbWlkPTc2MTlGQjE0ODkwNDkzMDJCMkM4NzYxOUZCMTQ4OTA0OTMwMkIyQzgmY2h1cmw9aHR0cHMlM2ElMmYlMmZ3d3cueW91dHViZS5jb20lMmZjaGFubmVsJTJmVUNfMGxXc0RRUGJBVGtYV2RaVFM4c2ZRJkZPUk09VklSRQ&ntb=1
+                - generic [ref=f2e385]:
+                  - generic [ref=f2e386]:
+                    - img "Playwright Automation Interview for Testers | QA Automation Interview | Playwright Tutorial" [ref=f2e388]
+                    - generic [ref=f2e391]: 35:14
+                  - generic [ref=f2e395]:
+                    - generic "Playwright Automation Interview for Testers | QA Automation Interview | Playwright Tutorial" [ref=f2e396]:
+                      - strong [ref=f2e397]: Playwright
+                      - text: Automation Interview for
+                      - strong [ref=f2e398]: Testers
+                      - text: "| QA Automation Interview |"
+                      - strong [ref=f2e399]: Playwright
+                      - text: Tutorial
+                    - generic [ref=f2e400]:
+                      - generic [ref=f2e401]:
+                        - img "Video source site" [ref=f2e402]
+                        - text: YouTube · RD Automation Learning
+                      - generic [ref=f2e403]: 6.6K views · 1 month ago
+        - listitem [ref=f2e404]:
+          - link "YouTube" [ref=f2e406] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=f1c81e4684e8f4482732e8c0c0df0fd24ed7927a126e7500393305ec9ab8c3ffJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFWG1ReE52S21kRHhBVmxvR1RIWE1y&ntb=1
+            - img "Global web icon" [ref=f2e410]
+            - generic [ref=f2e411]:
+              - generic [ref=f2e412]: YouTube
+              - generic [ref=f2e413]: https://www.youtube.com › playlist
+          - heading [level=2] [ref=f2e416]:
+            - link "Playwright TypeScript by Testers Talk - YouTube" [ref=f2e417] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=f1c81e4684e8f4482732e8c0c0df0fd24ed7927a126e7500393305ec9ab8c3ffJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFWG1ReE52S21kRHhBVmxvR1RIWE1y&ntb=1
+          - paragraph [ref=f2e419]:
+            - text: Playwright TypeScript by Testers talk, Playwright TypeScript Fixtures, Playwright TypeScript Locators, Playwright TypeScript Page …
+            - link "Read more" [ref=f2e420] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=f1c81e4684e8f4482732e8c0c0df0fd24ed7927a126e7500393305ec9ab8c3ffJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cueW91dHViZS5jb20vcGxheWxpc3Q_bGlzdD1QTFVlRElsaW80VEhFWG1ReE52S21kRHhBVmxvR1RIWE1y&ntb=1
+        - listitem [ref=f2e421]:
+          - link "bakkappan.github.io" [ref=f2e423] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=fa3e70b4750dcda09bb948d539aab6e9cb65b436fa3b8877d8d59e1cd5e7ff58JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL1BsYXl3cmlnaHRfVHlwZVNjcmlwdF9GdWxsQ291cnNlX0J5X1Rlc3RlcnNUYWxrLnBkZg&ntb=1
+            - img "Global web icon" [ref=f2e427]
+            - generic [ref=f2e428]:
+              - generic [ref=f2e429]: bakkappan.github.io
+              - generic [ref=f2e431]:
+                - generic [ref=f2e432]: https://bakkappan.github.io › Testers-Talk-Practice-Site › Play…
+                - text: · PDF file
+          - heading [level=2] [ref=f2e433]:
+            - link "Playwright_TypeScript_FullCourse_By_TestersTalk" [ref=f2e434] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=fa3e70b4750dcda09bb948d539aab6e9cb65b436fa3b8877d8d59e1cd5e7ff58JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL1BsYXl3cmlnaHRfVHlwZVNjcmlwdF9GdWxsQ291cnNlX0J5X1Rlc3RlcnNUYWxrLnBkZg&ntb=1
+          - paragraph [ref=f2e436]:
+            - text: "Step1: We need to install “Playwright Test for VSCode” extension. Step2: Press Ctrl+Shift+P or Command+Shift+P, enter “install …"
+            - link "Read more" [ref=f2e437] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=fa3e70b4750dcda09bb948d539aab6e9cb65b436fa3b8877d8d59e1cd5e7ff58JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL1BsYXl3cmlnaHRfVHlwZVNjcmlwdF9GdWxsQ291cnNlX0J5X1Rlc3RlcnNUYWxrLnBkZg&ntb=1
+        - listitem [ref=f2e438]:
+          - link "Github" [ref=f2e440] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=7ae53393b65ae7151d0adfd94d8b15fdefa536698ddcf3d4ce9efacdb4cc00b3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9naXRodWIuY29tL0Jha2thcHBhTi8&ntb=1
+            - img "Global web icon" [ref=f2e444]
+            - generic [ref=f2e445]:
+              - generic [ref=f2e446]: Github
+              - generic [ref=f2e447]: https://github.com › BakkappaN
+          - heading [level=2] [ref=f2e450]:
+            - link "BakkappaN (Testers Talk) · GitHub" [ref=f2e451] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=7ae53393b65ae7151d0adfd94d8b15fdefa536698ddcf3d4ce9efacdb4cc00b3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9naXRodWIuY29tL0Jha2thcHBhTi8&ntb=1
+          - paragraph [ref=f2e453]:
+            - text: In this Playwright with TypeScript Tutorial Full Course covered topics from basics to advance level. Playwright with TypeScript Full …
+            - link "Read more" [ref=f2e454] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=7ae53393b65ae7151d0adfd94d8b15fdefa536698ddcf3d4ce9efacdb4cc00b3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9naXRodWIuY29tL0Jha2thcHBhTi8&ntb=1
+        - listitem [ref=f2e455]:
+          - link "Playwright" [ref=f2e457] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=747d43aac70b8bc1efd5c62ef393223fb8d64075c8041d6895a85fcc09c03473JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9wbGF5d3JpZ2h0LmRldi8&ntb=1
+            - img "Global web icon" [ref=f2e461]
+            - generic [ref=f2e462]:
+              - generic [ref=f2e463]: Playwright
+              - generic [ref=f2e464]: https://playwright.dev
+          - heading [level=2] [ref=f2e467]:
+            - link "Fast and reliable end-to-end testing for modern web apps | Playwright" [ref=f2e468] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=747d43aac70b8bc1efd5c62ef393223fb8d64075c8041d6895a85fcc09c03473JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9wbGF5d3JpZ2h0LmRldi8&ntb=1
+          - paragraph [ref=f2e470]:
+            - text: Playwright enables reliable web automation for testing, scripting, and AI agents. One API to drive Chromium, Firefox, and WebKit — …
+            - link "Read more" [ref=f2e471] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=747d43aac70b8bc1efd5c62ef393223fb8d64075c8041d6895a85fcc09c03473JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9wbGF5d3JpZ2h0LmRldi8&ntb=1
+        - listitem [ref=f2e472]:
+          - link "Scribd" [ref=f2e474] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=bfe213e4d7c7baaf7008ddf8977fedb298ad2ee3c44cabbac54e8476f82cd7eaJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC84NjEyMjU1NTAvUGxheXdyaWdodC1UeXBlU2NyaXB0LUZ1bGwtQ291cnNlLWJ5LVRlc3RlcnMtVGFsaw&ntb=1
+            - img "Global web icon" [ref=f2e478]
+            - generic [ref=f2e479]:
+              - generic [ref=f2e480]: Scribd
+              - generic [ref=f2e481]: https://www.scribd.com › document › Playwright-TypeScript-Full...
+          - heading [level=2] [ref=f2e484]:
+            - link "Playwright TypeScript Full Course Guide | PDF | Selenium (Software ..." [ref=f2e485] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=bfe213e4d7c7baaf7008ddf8977fedb298ad2ee3c44cabbac54e8476f82cd7eaJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC84NjEyMjU1NTAvUGxheXdyaWdodC1UeXBlU2NyaXB0LUZ1bGwtQ291cnNlLWJ5LVRlc3RlcnMtVGFsaw&ntb=1
+          - paragraph [ref=f2e487]:
+            - text: Playwright TypeScript Full Course by Testers Talk - Free download as PDF File (.pdf), Text File (.txt) or read online for free. The …
+            - link "Read more" [ref=f2e488] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=bfe213e4d7c7baaf7008ddf8977fedb298ad2ee3c44cabbac54e8476f82cd7eaJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC84NjEyMjU1NTAvUGxheXdyaWdodC1UeXBlU2NyaXB0LUZ1bGwtQ291cnNlLWJ5LVRlc3RlcnMtVGFsaw&ntb=1
+        - listitem [ref=f2e489]:
+          - generic [ref=f2e490]:
+            - link "bakkappan.github.io" [ref=f2e491] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=ecb12ea554a7d2f0770dd5255fe476754dfa02b90fa88556b3dc53f379db867fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL0Z1bGxDb3Vyc2VEb2N1bWVudHMvUGxheXdyaWdodF9KYXZhU2NyaXB0X0NvdXJzZV9ieV9UZXN0ZXJzX1RhbGtfRG9jdW1lbnQuZG9jeA&ntb=1
+              - img "Global web icon" [ref=f2e495]
+            - generic [ref=f2e496]:
+              - link "bakkappan.github.io" [ref=f2e497] [cursor=pointer]:
+                - /url: https://www.bing.com/ck/a?!&&p=ecb12ea554a7d2f0770dd5255fe476754dfa02b90fa88556b3dc53f379db867fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL0Z1bGxDb3Vyc2VEb2N1bWVudHMvUGxheXdyaWdodF9KYXZhU2NyaXB0X0NvdXJzZV9ieV9UZXN0ZXJzX1RhbGtfRG9jdW1lbnQuZG9jeA&ntb=1
+              - generic [ref=f2e499]:
+                - link "bakkappan.github.io":
+                  - /url: https://www.bing.com/ck/a?!&&p=ecb12ea554a7d2f0770dd5255fe476754dfa02b90fa88556b3dc53f379db867fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL0Z1bGxDb3Vyc2VEb2N1bWVudHMvUGxheXdyaWdodF9KYXZhU2NyaXB0X0NvdXJzZV9ieV9UZXN0ZXJzX1RhbGtfRG9jdW1lbnQuZG9jeA&ntb=1
+                - generic [ref=f2e500]:
+                  - link "bakkappan.github.io" [ref=f2e501] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=ecb12ea554a7d2f0770dd5255fe476754dfa02b90fa88556b3dc53f379db867fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL0Z1bGxDb3Vyc2VEb2N1bWVudHMvUGxheXdyaWdodF9KYXZhU2NyaXB0X0NvdXJzZV9ieV9UZXN0ZXJzX1RhbGtfRG9jdW1lbnQuZG9jeA&ntb=1
+                    - generic [ref=f2e502]: https://bakkappan.github.io › Testers-Talk-Practic…
+                    - text: · DOC file ·
+                  - link "Web view" [ref=f2e503] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=0136d2fb5414280d7d256fea9fb65e3544124731858a7b25b37cc38ec2c6c93cJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly92aWV3Lm9mZmljZWFwcHMubGl2ZS5jb20vb3Avdmlldy5hc3B4P3NyYz1odHRwcyUzQSUyRiUyRmJha2thcHBhbi5naXRodWIuaW8lMkZUZXN0ZXJzLVRhbGstUHJhY3RpY2UtU2l0ZSUyRkZ1bGxDb3Vyc2VEb2N1bWVudHMlMkZQbGF5d3JpZ2h0X0phdmFTY3JpcHRfQ291cnNlX2J5X1Rlc3RlcnNfVGFsa19Eb2N1bWVudC5kb2N4&ntb=1
+          - heading [level=2] [ref=f2e504]:
+            - link "playwright FULL COURSE BY Testers talk [Bakkappa N]" [ref=f2e505] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=ecb12ea554a7d2f0770dd5255fe476754dfa02b90fa88556b3dc53f379db867fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL0Z1bGxDb3Vyc2VEb2N1bWVudHMvUGxheXdyaWdodF9KYXZhU2NyaXB0X0NvdXJzZV9ieV9UZXN0ZXJzX1RhbGtfRG9jdW1lbnQuZG9jeA&ntb=1
+          - paragraph [ref=f2e507]:
+            - text: Playwright uses CDP to communicate with chromium or chrome browser, similarly playwright has implemented CDP to communicate …
+            - link "Read more" [ref=f2e508] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=ecb12ea554a7d2f0770dd5255fe476754dfa02b90fa88556b3dc53f379db867fJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9iYWtrYXBwYW4uZ2l0aHViLmlvL1Rlc3RlcnMtVGFsay1QcmFjdGljZS1TaXRlL0Z1bGxDb3Vyc2VEb2N1bWVudHMvUGxheXdyaWdodF9KYXZhU2NyaXB0X0NvdXJzZV9ieV9UZXN0ZXJzX1RhbGtfRG9jdW1lbnQuZG9jeA&ntb=1
+        - listitem [ref=f2e509]:
+          - link "Scribd" [ref=f2e511] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=1c5fa2ccf3e43114240ebc95afa95329a1890c6f85cbe7b308fcba120f0d78a3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC85OTA1MTY2NDQvUGxheXdyaWdodC1UeXBlU2NyaXB0LUZ1bGxDb3Vyc2UtYnktVGVzdGVyc1RhbGs&ntb=1
+            - img "Global web icon" [ref=f2e515]
+            - generic [ref=f2e516]:
+              - generic [ref=f2e517]: Scribd
+              - generic [ref=f2e518]: https://www.scribd.com › ... › Playwright-TypeScript-FullCourse-by-TestersTalk
+          - heading [level=2] [ref=f2e521]:
+            - link "Playwright TypeScript FullCourse by TestersTalk" [ref=f2e522] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=1c5fa2ccf3e43114240ebc95afa95329a1890c6f85cbe7b308fcba120f0d78a3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC85OTA1MTY2NDQvUGxheXdyaWdodC1UeXBlU2NyaXB0LUZ1bGxDb3Vyc2UtYnktVGVzdGVyc1RhbGs&ntb=1
+          - paragraph [ref=f2e524]:
+            - text: The document outlines a comprehensive course on Playwright with TypeScript, covering topics such as installation, architecture, …
+            - link "Read more" [ref=f2e525] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=1c5fa2ccf3e43114240ebc95afa95329a1890c6f85cbe7b308fcba120f0d78a3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly93d3cuc2NyaWJkLmNvbS9kb2N1bWVudC85OTA1MTY2NDQvUGxheXdyaWdodC1UeXBlU2NyaXB0LUZ1bGxDb3Vyc2UtYnktVGVzdGVyc1RhbGs&ntb=1
+        - listitem [ref=f2e526]:
+          - link "Github" [ref=f2e528] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=5589322a9d0f7a72d3ebe25bb3d19e6c1866756319f8b513daf8e489452fa0d5JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9naXRodWIuY29tL0Jha2thcHBhTi9UZXN0ZXJzLVRhbGstUHJhY3RpY2UtU2l0ZS9ibG9iL21haW4vUGxheXdyaWdodF9UeXBlU2NyaXB0X0Z1bGxDb3Vyc2VfQnlfVGVzdGVyc1RhbGsucGRm&ntb=1
+            - img "Global web icon" [ref=f2e532]
+            - generic [ref=f2e533]:
+              - generic [ref=f2e534]: Github
+              - generic [ref=f2e535]: https://github.com › BakkappaN › Testers-Talk-Practice-Site › blob › main › ...
+          - heading [level=2] [ref=f2e538]:
+            - link "Testers-Talk-Practice-Site/Playwright_TypeScript_FullCourse_By" [ref=f2e539] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=5589322a9d0f7a72d3ebe25bb3d19e6c1866756319f8b513daf8e489452fa0d5JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9naXRodWIuY29tL0Jha2thcHBhTi9UZXN0ZXJzLVRhbGstUHJhY3RpY2UtU2l0ZS9ibG9iL21haW4vUGxheXdyaWdodF9UeXBlU2NyaXB0X0Z1bGxDb3Vyc2VfQnlfVGVzdGVyc1RhbGsucGRm&ntb=1
+          - paragraph [ref=f2e541]: Testers Talk Practice Site. Contribute to BakkappaN/Testers-Talk-Practice-Site development by creating an account on GitHub.
+        - listitem [ref=f2e542]:
+          - link "Playwright" [ref=f2e544] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=a9fb45cfe196df28f7ee201b871a0545e4f2af018c846d205f02abd1bc32f684JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9wbGF5d3JpZ2h0LmRldi9jb21tdW5pdHkvY29uZmVyZW5jZS12aWRlb3M&ntb=1
+            - img "Global web icon" [ref=f2e548]
+            - generic [ref=f2e549]:
+              - generic [ref=f2e550]: Playwright
+              - generic [ref=f2e551]: https://playwright.dev › community › conference-videos
+          - heading [level=2] [ref=f2e554]:
+            - link "Conference Videos | Playwright" [ref=f2e555] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=a9fb45cfe196df28f7ee201b871a0545e4f2af018c846d205f02abd1bc32f684JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cHM6Ly9wbGF5d3JpZ2h0LmRldi9jb21tdW5pdHkvY29uZmVyZW5jZS12aWRlb3M&ntb=1
+          - paragraph [ref=f2e557]: "Playwright: De Cero a Continuous Testing con Low Code. ¿Es posible?"
+        - listitem [ref=f2e558]:
+          - generic [ref=f2e559]:
+            - heading [level=2] [ref=f2e560]:
+              - link "Images of Playwright by Testers Talk" [ref=f2e561] [cursor=pointer]:
+                - /url: https://www.bing.com/ck/a?!&&p=4c4f6b6b3708b748b362e0b74a1c36d40bbb14836f6978d3f01e027b08d09f3bJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L2ltYWdlcy9zZWFyY2g_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZxcHZ0PXBsYXl3cmlnaHQrYnkrdGVzdGVycyt0YWxrJkZPUk09SUdSRQ&ntb=1
+              - navigation "Related searches" [ref=f2e566]:
+                - list "Please use arrow keys to navigate" [ref=f2e572]:
+                  - listitem [ref=f2e573]:
+                    - link "Playwright Demo" [ref=f2e574] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=f1932e9e338bfafca8b7c2951c0607410ec716e4d426a91eb8c40a5c6cf2ff48JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrRGVtbyZtbXJlcXJ5PXJzZ2JpbWcmbW1yZXFoPVowZEZLMnJDSiUyZkYlMmYxdmUxaWljeUNGZmVLR3ZheEpNSEQlMmJkU2RqY2dSOFklM2QmRk9STT1JUlNTUlA&ntb=1
+                  - listitem [ref=f2e578]:
+                    - link "Playwright Testing" [ref=f2e579] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=d1ea1ebf958518327ee119a11b7023ee6362730ef944f4c297ce6fb07737d2a6JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrVGVzdGluZyZtbXJlcXJ5PXJzZ2JpbWcmbW1yZXFoPWpyemlPUjZ0UHJrMmtlREY2dkZzMWdZYmQxeFRMUHNiNXl0bjlxbTZMWmslM2QmRk9STT1JUlNTUlA&ntb=1
+                  - listitem [ref=f2e583]:
+                    - link "Playwright Tutorial" [ref=f2e584] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=36dfb7424bb7b672113fdfe114aa935762adc85db5f952c702adac8ece0e49f7JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrVHV0b3JpYWwmbW1yZXFyeT1yc2diaW1nJm1tcmVxaD01cm1pV2d4NUw0eHptSzVOSTNBc2pvQk45d3hvNGR0SGVEMWt5SDMlMmZiSEElM2QmRk9STT1JUlNTUlA&ntb=1
+                  - listitem [ref=f2e588]:
+                    - link "Playwright Dev" [ref=f2e589] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=6b3410b6bf9a1e2a574d33491a13c6dae4f71261afb98c7304bb5e4174f481b4JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrRGV2Jm1tcmVxcnk9cnNnYmltZyZtbXJlcWg9clk1OEEyYlVGVDVhbDM5SmdaQmg0bUcxSWpXV3dWJTJmJTJmSjNJWnhqUktXbEElM2QmRk9STT1JUlNTUlA&ntb=1
+                  - listitem [ref=f2e593]:
+                    - link "Playwright App" [ref=f2e594] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=fea182ec32406f3ded79d1f1e7df33657715b3fba0bf2600f64639417e7b7860JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrQXBwJm1tcmVxcnk9cnNnYmltZyZtbXJlcWg9SnlZMGxxJTJiQmtrdmlGJTJiaU5ydWdQVE1teHpYWFBadlh2dHZHRnREaVl2b0UlM2QmRk9STT1JUlNTUlA&ntb=1
+                  - listitem [ref=f2e598]:
+                    - link "Playwright Basics" [ref=f2e599] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=db2c99826795e61e9935da37c2cd2572d564b63a7c2b40bec59fd082bb115acdJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrQmFzaWNzJm1tcmVxcnk9cnNnYmltZyZtbXJlcWg9V05rWVdTQWFWMlE1azBzU0tBZTM4WVJjeUF3WHJoRU5LJTJmVkJIS2s0cVJrJTNkJkZPUk09SVJTU1JQ&ntb=1
+                  - listitem [ref=f2e603]:
+                    - link "Playwright Features" [ref=f2e604] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=3fe9de56e0803fdc7a8894df9484d0ddabe9a3b806c347e5651057c85ddbebc9JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrRmVhdHVyZXMmbW1yZXFyeT1yc2diaW1nJm1tcmVxaD1JTGVSMVlqelZseDhmQiUyYnBROWZLc0FzTHJ0cDlnSzcxUUFhTlVFOSUyZmxvdyUzZCZGT1JNPUlSU1NSUA&ntb=1
+                  - listitem [ref=f2e608]:
+                    - link "Playwright Test" [ref=f2e609] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=539cf0a64d1d89ddec288d5f4909bf8b433249950e678ce286a900eac636d725JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQrVGVzdCZtbXJlcXJ5PXJzZ2JpbWcmbW1yZXFoPWF4a095MXdTWERKZEtmSHRxS1pmNjVhJTJiTWVKY1NKWFFnNyUyYnAyWk8xdHZjJTNkJkZPUk09SVJTU1JQ&ntb=1
+                  - listitem [ref=f2e613]:
+                    - link "Playwright" [ref=f2e614] [cursor=pointer]:
+                      - /url: https://www.bing.com/ck/a?!&&p=9aefec21a86a6d076c5a21d50c808e926e1648aaf067268502fc6f7371a22ee0JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPVBsYXl3cmlnaHQmbW1yZXFyeT1yc2diaW1nJm1tcmVxaD1HczNVOXFsWkpxNE1pNDYwbnZRSHVDaEtMd1ZGZWwlMmJraklKQjRCTm1nVlElM2QmRk9STT1JUlNTUlA&ntb=1
+            - list "Please use arrow keys to navigate" [ref=f2e624]:
+              - listitem [ref=f2e625]:
+                - list [ref=f2e626]:
+                  - listitem [ref=f2e627]:
+                    - link "Medium" [ref=f2e629] [cursor=pointer]:
+                      - /url: /images/search?view=detailV2&ccid=SpWxwxKu&id=21366AD25FE5E8D3891F2A13F571E2575A20F9D1&thid=OIP.SpWxwxKumpJgqfWt7OrbpQHaEK&mediaurl=https%3a%2f%2fmiro.medium.com%2fv2%2fresize%3afit%3a1144%2fformat%3awebp%2f1*XkVXDn0U6APeUyQ-lVjchQ.png&exph=644&expw=1144&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=23628898EBF76F799C7373B61AC256EC&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e633]:
+                    - link "Best Practices for Writing Scalable Playwright Test Scripts" [ref=f2e635] [cursor=pointer]:
+                      - /url: /images/search?view=detailV2&ccid=8gXk8eGF&id=B2898463159FBC2054276FF42C9CE9AA16CE5BFE&thid=OIP.8gXk8eGFCi0BgZE4OZsBHQHaEK&mediaurl=https%3a%2f%2fcdn.prod.website-files.com%2f64b7ba4dc9375b7b74b2135e%2f6777dbfc70a56fbe023f324b_6777db311d115e311104e729_1.jpeg&exph=756&expw=1344&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=C244709613EF13E0105E5FF9065FE38F&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e639]:
+                    - 'link "Playwright Testing Essentials: A Beginner''s Guide | Better Stack Community" [ref=f2e641] [cursor=pointer]':
+                      - /url: /images/search?view=detailV2&ccid=C55RZJON&id=22F2E47E1B1FFC53CC4D8A40E086D4223301EDD7&thid=OIP.C55RZJONgx9WKdiQUqo-BQHaEh&mediaurl=https%3a%2f%2fimagedelivery.net%2fxZXo0QFi-1_4Zimer-T0XQ%2f8d02c87f-a69f-49bb-2132-d9a0842c1700%2forig&exph=1504&expw=2460&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=E1217E2A650DB5D0FCD6B5A6143499E4&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e645]:
+                    - link "O que é o Microsoft Playwright Testing? - Microsoft Playwright Testing ..." [ref=f2e647] [cursor=pointer]:
+                      - /url: /images/search?view=detailV2&ccid=dX%2f%2b4%2bEt&id=9ACDFBAECFFDDA5DB94E049B312A0EE6D6652D02&thid=OIP.dX_-4-Et_2pdDdJvlbDrcwHaEK&mediaurl=https%3a%2f%2flearn.microsoft.com%2fpt-br%2fazure%2fplaywright-testing%2fmedia%2foverview-what-is-microsoft-playwright-testing%2fplaywright-testing-architecture-overview.png&exph=2160&expw=3840&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=890A28C9B489829C6E2C9542E9AA9FD4&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e651]:
+                    - link "How to Handle Dialog Box in Playwright With Example" [ref=f2e653] [cursor=pointer]:
+                      - /url: /images/search?view=detailV2&ccid=H3J%2fKdPO&id=7B6DF130440DAB2094A13BA3A5D8BFACD98A4AEA&thid=OIP.H3J_KdPO9qE1Vski2wUiHQHaEz&mediaurl=https%3a%2f%2fsp-ao.shortpixel.ai%2fclient%2fto_webp%2cq_lossy%2cret_img%2cw_763%2ch_495%2fhttps%3a%2f%2fsoftware-testing-tutorials-automation.com%2fwp-content%2fuploads%2f2026%2f05%2fplaywright-test-runner-tutorial.png&exph=495&expw=763&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=E6BB2FF9DC786D148DA2DB53D050D9DB&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e657]:
+                    - 'link "Playwright E2E Testing Guide: Setup, Advanced Techniques & CI/CD ..." [ref=f2e659] [cursor=pointer]':
+                      - /url: /images/search?view=detailV2&ccid=EzKfzaUT&id=B57189469A2DE044C48BD9A1054D3BED1C743955&thid=OIP.EzKfzaUTDl4Ee1EWatCIegHaDL&mediaurl=https%3a%2f%2fwww.deviqa.com%2fposts%2fguide-to-playwright-end-to-end-testing-in-2025%2fplaywright-test-workflow.webp&exph=684&expw=1592&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=8A63A6AA884455AFCD6757DA779D51DF&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e663]:
+                    - link "Comprehensive Guide to End-to-End Testing with Playwright for Web ..." [ref=f2e665] [cursor=pointer]:
+                      - /url: /images/search?view=detailV2&ccid=pjrODj%2bX&id=8C9D8C13BB10B5FBF188366715A5ABF717558A96&thid=OIP.pjrODj-XPCt5xG3_TJgJlQHaEK&mediaurl=https%3a%2f%2fcdn.prod.website-files.com%2f64b7ba4dc9375b7b74b2135e%2f67811498d6252469ea678044_6781143187ccfd750873d903_7.jpeg&exph=756&expw=1344&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=DF30840293C1B973FA0D46C2D51B7E0A&selectedIndex=0&idpp=serp
+                  - listitem [ref=f2e669]:
+                    - link "#1 Playwright Tutorial Full Course 2026 | Playwright Testing Tutorial ..." [ref=f2e671] [cursor=pointer]:
+                      - /url: /images/search?view=detailV2&ccid=7giKfcHo&id=9E9DA3F060C8769BDA78C36658D192AC3AEBACDF&thid=OIP.7giKfcHoHILL1M3KcdfMkgHaEK&mediaurl=https%3a%2f%2fglasp.co%2f_next%2fimage%3furl%3dhttps%3a%252F%252Fi.ytimg.com%252Fvi%252F2poXBtifpzA%252Fmaxresdefault.jpg%26w%3d1920%26q%3d75&exph=720&expw=1280&q=playwright+by+testers+talk&mode=overlay&FORM=IQFRBA&ck=7439546636B9998B205C07EDE35C3AB0&selectedIndex=0&idpp=serp
+            - link "See all images" [ref=f2e676] [cursor=pointer]:
+              - /url: https://www.bing.com/ck/a?!&&p=39572f51581d9d46c01c23c4b8fc7588cca64f306306964a618a0bde1da43f8dJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L2ltYWdlcy9zZWFyY2g_cT1wbGF5d3JpZ2h0K2J5K3Rlc3RlcnMrdGFsayZxcHZ0PXBsYXl3cmlnaHQrYnkrdGVzdGVycyt0YWxrJkZPUk09SVFGUk1M&ntb=1
+              - button "See all images" [ref=f2e680]
+        - listitem [ref=f2e683]:
+          - generic [ref=f2e684]:
+            - heading [level=2] [ref=f2e685]:
+              - text: Related searches for
+              - strong [ref=f2e686]: playwright by testers talk
+            - list [ref=f2e687]:
+              - listitem [ref=f2e688]:
+                - link [ref=f2e689] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=882b097b734df9f26121f43cc50c4504312f6a987e56fc473e7c4513c2fb982bJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPWlzK3BsYXl3cmlnaHQraGFyZCt0bytsZWFybiZGT1JNPVFTUkUx&ntb=1
+                  - generic [ref=f2e691]:
+                    - strong [ref=f2e692]: is
+                    - text: playwright
+                    - strong [ref=f2e693]: hard to learn
+              - listitem [ref=f2e694]:
+                - link [ref=f2e695] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=040e9226160e014bc0b738c3411052cf31805c4f0b712a28cdba35447b36ed02JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPWRvZXMrcGxheXdyaWdodCtuZWVkK2NvZGluZyZGT1JNPVFTUkUy&ntb=1
+                  - generic [ref=f2e697]:
+                    - strong [ref=f2e698]: does
+                    - text: playwright
+                    - strong [ref=f2e699]: need coding
+              - listitem [ref=f2e700]:
+                - link [ref=f2e701] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=9f79f6b5837d97ee09713100162d2a0636f158fe92eefdc5a014fae34bd8a3f3JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXBsYXl3cmlnaHQrd2l0aCtUeXBlU2NyaXB0K2NvdXJzZSZGT1JNPVFTUkUz&ntb=1
+                  - generic [ref=f2e703]:
+                    - text: playwright
+                    - strong [ref=f2e704]: with TypeScript course
+              - listitem [ref=f2e705]:
+                - link [ref=f2e706] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=da47019f53171e2bfeed0baf89adcaa0d6d47f3a13f8d775ff333212e00a602dJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXBsYXl3cmlnaHQrYXV0b21hdGlvbit3aXRoK1R5cGVTY3JpcHQrdHV0b3JpYWwmRk9STT1RU1JFNA&ntb=1
+                  - generic [ref=f2e708]:
+                    - text: playwright
+                    - strong [ref=f2e709]: automation with TypeScript tutorial
+              - listitem [ref=f2e710]:
+                - link [ref=f2e711] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=0a2967d9c9981ad02311fb562592fee74d4c5752ee4ca857bcf4cb988e0d003bJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXByZXJlcXVpc2l0ZXMrdG8rbGVhcm4rcGxheXdyaWdodCthdXRvbWF0aW9uJkZPUk09UVNSRTU&ntb=1
+                  - generic [ref=f2e713]:
+                    - strong [ref=f2e714]: prerequisites to learn
+                    - text: playwright
+                    - strong [ref=f2e715]: automation
+              - listitem [ref=f2e716]:
+                - link [ref=f2e717] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=b8ceb3cbea1209f7ace1ac32c6a4b43475ec1b4514ed2a1a9afc2498352d3aa0JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXByZXJlcXVpc2l0ZXMrZm9yK2xlYXJuaW5nK3BsYXl3cmlnaHQmRk9STT1RU1JFNg&ntb=1
+                  - generic [ref=f2e719]:
+                    - strong [ref=f2e720]: prerequisites for learning
+                    - text: playwright
+              - listitem [ref=f2e721]:
+                - link [ref=f2e722] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=7c81231e59a2be97b5041ae942195bd97a3dda19cea3f061324207c413018c81JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXBsYXl3cmlnaHQrd2l0aCtUeXBlU2NyaXB0K2Jhc2ljK2NvZGVzJkZPUk09UVNSRTc&ntb=1
+                  - generic [ref=f2e724]:
+                    - text: playwright
+                    - strong [ref=f2e725]: with TypeScript basic codes
+              - listitem [ref=f2e726]:
+                - link [ref=f2e727] [cursor=pointer]:
+                  - /url: https://www.bing.com/ck/a?!&&p=c06343c9bfcf29de4cd19dddff56863aa5912c565880be31bcc8df78c04b0310JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXByZXJlcXVpc2l0ZXMrZm9yK3BsYXl3cmlnaHQrYXV0b21hdGlvbiZGT1JNPVFTUkU4&ntb=1
+                  - generic [ref=f2e729]:
+                    - strong [ref=f2e730]: prerequisites for
+                    - text: playwright
+                    - strong [ref=f2e731]: automation
+        - listitem [ref=f2e732]:
+          - navigation "More results for playwright by testers talk" [ref=f2e733]:
+            - list [ref=f2e734]:
+              - listitem [ref=f2e735]:
+                - generic "Page 1" [ref=f2e736]: "1"
+              - listitem [ref=f2e737]:
+                - link "Page 2" [ref=f2e738] [cursor=pointer]:
+                  - /url: /search?q=playwright+by+testers+talk&sp=-1&lq=0&pq=&sc=0-0&qs=n&sk=&cvid=1F6BD26F150D4239A8CA26002C48C9EC&FPIG=F8D9BF90181B462CB361356E6B009D97&first=11&FORM=PERE
+                  - text: "2"
+              - listitem [ref=f2e739]:
+                - link "Page 3" [ref=f2e740] [cursor=pointer]:
+                  - /url: /search?q=playwright+by+testers+talk&sp=-1&lq=0&pq=&sc=0-0&qs=n&sk=&cvid=1F6BD26F150D4239A8CA26002C48C9EC&FPIG=F8D9BF90181B462CB361356E6B009D97&first=21&FORM=PERE1
+                  - text: "3"
+              - listitem [ref=f2e741]:
+                - link "Next page" [ref=f2e742] [cursor=pointer]:
+                  - /url: /search?q=playwright+by+testers+talk&sp=-1&lq=0&pq=&sc=0-0&qs=n&sk=&cvid=1F6BD26F150D4239A8CA26002C48C9EC&FPIG=F8D9BF90181B462CB361356E6B009D97&first=11&FORM=PORE
+      - complementary "Additional Results" [ref=f2e743]:
+        - list [ref=f2e744]:
+          - listitem [ref=f2e745]:
+            - generic "Related searches" [ref=f2e746]:
+              - generic [ref=f2e748]:
+                - heading "Related searches" [level=2] [ref=f2e750]
+                - generic [ref=f2e751]:
+                  - link [ref=f2e753] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=2b9c9eb7c497dcb1c61450cbfc081324dc4553f959c1f4ea0b4a17e56bfb2aacJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPWlzK3BsYXl3cmlnaHQraGFyZCt0bytsZWFybiZGT1JNPVI1RkQ&ntb=1
+                    - generic [ref=f2e755]:
+                      - strong [ref=f2e756]: is
+                      - text: playwright
+                      - strong [ref=f2e757]: hard to learn
+                  - link [ref=f2e759] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=c577125776fbbc1fbedf9435203a66bb30dec0e6d535e42ee9e5c4723cbaf7acJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPWRvZXMrcGxheXdyaWdodCtuZWVkK2NvZGluZyZGT1JNPVI1RkQx&ntb=1
+                    - generic [ref=f2e761]:
+                      - strong [ref=f2e762]: does
+                      - text: playwright
+                      - strong [ref=f2e763]: need coding
+                  - link [ref=f2e765] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=c32d4f502919fa31c2b88933c9af17288aa307ecb8a3284b522a83fa79727a35JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXBsYXl3cmlnaHQrd2l0aCtUeXBlU2NyaXB0K2NvdXJzZSZGT1JNPVI1RkQy&ntb=1
+                    - generic [ref=f2e767]:
+                      - text: playwright
+                      - strong [ref=f2e768]: with TypeScript course
+                  - link [ref=f2e770] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=540dc9a8939344c556966685226f4974f3a9a6e661bd7e6c24744e8951842f91JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXBsYXl3cmlnaHQrYXV0b21hdGlvbit3aXRoK1R5cGVTY3JpcHQrdHV0b3JpYWwmRk9STT1SNUZEMw&ntb=1
+                    - generic [ref=f2e772]:
+                      - text: playwright
+                      - strong [ref=f2e773]: automation with TypeScript tutorial
+                  - link [ref=f2e775] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=3eda8ada1bf63cd02d016d0cd669987db77bde9df00d6006146b09e3a75b44e7JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXByZXJlcXVpc2l0ZXMrdG8rbGVhcm4rcGxheXdyaWdodCthdXRvbWF0aW9uJkZPUk09UjVGRDQ&ntb=1
+                    - generic [ref=f2e777]:
+                      - strong [ref=f2e778]: prerequisites to learn
+                      - text: playwright
+                      - strong [ref=f2e779]: automation
+                  - link [ref=f2e781] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=f76f169347995d5e4b6c32d9698dddeeba4793428b0aac249c880818a51f6d6dJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXByZXJlcXVpc2l0ZXMrZm9yK2xlYXJuaW5nK3BsYXl3cmlnaHQmRk9STT1SNUZENQ&ntb=1
+                    - generic [ref=f2e783]:
+                      - strong [ref=f2e784]: prerequisites for learning
+                      - text: playwright
+                  - link [ref=f2e786] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=d2549b6ed22eecfcc85e14a18737c3c786a96d7a18c561ff41c4609dd1b12c88JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXBsYXl3cmlnaHQrd2l0aCtUeXBlU2NyaXB0K2Jhc2ljK2NvZGVzJkZPUk09UjVGRDY&ntb=1
+                    - generic [ref=f2e788]:
+                      - text: playwright
+                      - strong [ref=f2e789]: with TypeScript basic codes
+                  - link [ref=f2e791] [cursor=pointer]:
+                    - /url: https://www.bing.com/ck/a?!&&p=9d5ce510b7b0490f040fede665804afaf23714eb31f9cf655828ab0ba3125a58JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1L3NlYXJjaD9xPXByZXJlcXVpc2l0ZXMrZm9yK3BsYXl3cmlnaHQrYXV0b21hdGlvbiZGT1JNPVI1RkQ3&ntb=1
+                    - generic [ref=f2e793]:
+                      - strong [ref=f2e794]: prerequisites for
+                      - text: playwright
+                      - strong [ref=f2e795]: automation
+  - contentinfo [ref=f2e796]:
+    - generic [ref=f2e797]:
+      - list:
+        - listitem [ref=f2e798]:
+          - link "Privacy" [ref=f2e799] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=897619e157cc11fdac4056fe46bd6dc24f27059f85feccea734f5ef5e48ade4aJmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSWQ9NTIxODM5&ntb=1
+        - listitem [ref=f2e800]:
+          - link "Terms" [ref=f2e801] [cursor=pointer]:
+            - /url: https://www.bing.com/ck/a?!&&p=71f5207c0759a2600db741b698bb2a6d8ef57d24594099c9fe19d66b7fd48662JmltdHM9MTc5NTU2NDgwMA&ptn=3&ver=2&hsh=4&fclid=15a50530-558a-6751-32db-1d2d54ac66d9&u=a1aHR0cDovL2dvLm1pY3Jvc29mdC5jb20vZndsaW5rLz9MaW5rSUQ9MjQ2MzM4&ntb=1
+```
+
+# Test source
+
+```ts
+  1  | import { test, expect } from '@playwright/test';
+  2  | 
+  3  | test('Data Driven Testing Using JSON', async ({ page }) => {
+  4  |     
+  5  |     await page.goto('https://www.bing.com/');
+  6  | 
+  7  |     
+  8  |     await page.locator('textarea[type="search"]').fill('playwright by testers talk');
+  9  |    await page.getByRole('button', { name: 'Search', exact: true }).click();
+  10 | 
+  11 |    await page.waitForLoadState('domcontentloaded');
+  12 | 
+  13 |    await page.getByRole('link', {
+  14 |     name: 'Playwright by Testers Talk - YouTube',
+  15 |     exact: true
+> 16 | }).click();
+     |    ^ Error: locator.click: Error: strict mode violation: getByRole('link', { name: 'Playwright by Testers Talk - YouTube', exact: true }) resolved to 2 elements:
+  17 | 
+  18 |      await expect(page).toHaveTitle('Playwright by Testers Talk - YouTube');
+  19 |  });
+```

@@ -1,0 +1,4 @@
+Before Each Test
+Test2 execution is started
+After Each Test
+After All Tests
