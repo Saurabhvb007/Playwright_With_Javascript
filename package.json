@@ -2,6 +2,7 @@
   "name": "playwright_typescript_fullcourse",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {},
   "keywords": [],
   "author": "",
@@ -14,6 +15,7 @@
     "allure-playwright": "^3.15.0"
   },
   "dependencies": {
+    "@faker-js/faker": "^10.6.0",
     "csv-parse": "^7.0.3",
     "dotenv": "^18.0.10",
     "xlsx": "^0.18.5"

@@ -17,14 +17,18 @@
     "grep": {},
     "grepInvert": null,
     "maxFailures": 0,
-    "metadata": {},
+    "metadata": {
+      "actualWorkers": 0
+    },
     "preserveOutput": "always",
     "projects": [
       {
         "outputDir": "C:/Users/saura/Desktop/Playwright_Typescript_FullCourse/test-results",
         "repeatEach": 1,
         "retries": 0,
-        "metadata": {},
+        "metadata": {
+          "actualWorkers": 0
+        },
         "id": "Google Chrome",
         "name": "Google Chrome",
         "testDir": "C:/Users/saura/Desktop/Playwright_Typescript_FullCourse/tests",
@@ -42,7 +46,9 @@
         "outputDir": "C:\\Users\\saura\\Desktop\\Playwright_Typescript_FullCourse\\test-results",
         "repeatEach": 1,
         "retries": 0,
-        "metadata": {},
+        "metadata": {
+          "actualWorkers": 0
+        },
         "name": "Google Chrome",
         "testDir": "C:\\Users\\saura\\Desktop\\Playwright_Typescript_FullCourse\\tests",
         "snapshotDir": "C:\\Users\\saura\\Desktop\\Playwright_Typescript_FullCourse\\tests",
@@ -121,15 +127,10 @@
     "webServer": null
   },
   "suites": [],
-  "errors": [
-    {
-      "message": "Error: Cannot detect changed files for --only-changed mode:\ngit diff HEAD --name-only -z\n\n\n\nfatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.\nUse '--' to separate paths from revisions, like this:\n'git <command> [<revision>...] -- [<file>...]'\n",
-      "stack": "Error: Cannot detect changed files for --only-changed mode:\ngit diff HEAD --name-only -z\n\n\n\nfatal: ambiguous argument 'HEAD': unknown revision or path not in the working tree.\nUse '--' to separate paths from revisions, like this:\n'git <command> [<revision>...] -- [<file>...]'\n"
-    }
-  ],
+  "errors": [],
   "stats": {
-    "startTime": "2026-11-28T06:42:47.317Z",
-    "duration": 492.22299999999984,
+    "startTime": "2026-11-28T06:48:15.545Z",
+    "duration": 341.77200000000005,
     "expected": 0,
     "skipped": 0,
     "unexpected": 0,

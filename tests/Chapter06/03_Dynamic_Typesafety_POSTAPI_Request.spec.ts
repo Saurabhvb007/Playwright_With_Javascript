@@ -1,0 +1,61 @@
+import { test, expect } from "@playwright/test";
+import {getPOSTAPIRequestBody } from "../../src/utils/APIHelper.js";
+import path from "path";
+import fs from "fs";
+import { faker } from '@faker-js/faker';
+import { fileURLToPath } from 'url';
+
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+test.use({
+    baseURL: process.env.BASE_API_URL,
+})
+
+
+
+test('Create POST API Request using Dynamic response body in playwright & typescript 2', async ({ request }) => {
+
+    // Reading json file
+    const filePath = path.join(__dirname, '../../test-data/api_requests/Dynamic_POST_API_Request.json');
+    const jsonTemplate = fs.readFileSync(filePath, 'utf-8');
+
+    const firstname = faker.person.firstName();
+    const lastname = faker.person.lastName();
+    const totalprice = faker.number.int({min: 1000, max:10000});
+
+   const postAPIRequest = await getPOSTAPIRequestBody(firstname, lastname, totalprice,
+        true, "breakfast", "2025-01-01", "2025-01-03");
+
+   
+
+    // Create POST API Request
+    const postAPIResponse = await request.post(`/booking`, { data: postAPIRequest });
+
+    // Print JSON API response
+    const jsonPOSTAPIResponse = await postAPIResponse.json();
+    console.log('POST API Response : ' + JSON.stringify(jsonPOSTAPIResponse, null, 2));
+
+    // Validating api response
+    expect(postAPIResponse.status()).toBe(200);
+    expect(postAPIResponse.statusText()).toBe('OK');
+    expect(postAPIResponse.headers()['content-type']).toContain('application/json');
+
+    // Validate propert/key names
+    expect(jsonPOSTAPIResponse.booking).toHaveProperty('firstname');
+    expect(jsonPOSTAPIResponse.booking).toHaveProperty('lastname');
+
+    expect(jsonPOSTAPIResponse.booking.bookingdates).toHaveProperty('checkin');
+    expect(jsonPOSTAPIResponse.booking.bookingdates).toHaveProperty('checkout');
+
+    // Validate API response body
+    expect(jsonPOSTAPIResponse.bookingid).toBeGreaterThan(0);
+    expect(jsonPOSTAPIResponse.booking.firstname).toBe(firstname);
+    expect(jsonPOSTAPIResponse.booking.lastname).toBe(lastname);
+    expect(jsonPOSTAPIResponse.booking.totalprice).toBe(totalprice);          
+
+    expect(jsonPOSTAPIResponse.booking.bookingdates.checkin).toBe('2025-01-01');
+    expect(jsonPOSTAPIResponse.booking.bookingdates.checkout).toBe('2025-01-03');
+
+})

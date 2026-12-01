@@ -1,11 +1,13 @@
 import { test, expect } from "@playwright/test";
-import { HomePage } from "../../src/pages/Homepage";
-import { ResultPage } from "../../src/pages/Resultpage";
-import { PlaylistPage } from "../../src/pages/Playlistpage";
+import { HomePage } from "../../src/pages/Homepage.js";
+import { ResultPage } from "../../src/pages/Resultpage.js";
+import { PlaylistPage } from "../../src/pages/Playlistpage.js";
 
 test("Page Object Model Test in Playwright", async ({ page }) => {
-    
-    console.log("Search Keyword is : " + process.env.SEARCHKEYWORD);
+
+    await page.setViewportSize({ width: 1600, height: 700 });
+
+    console.log("Search Keyword is.. : " + process.env.SEARCHKEYWORD);
     const homePage = new HomePage(page);
     await homePage.goToURL();
     await homePage.searchWithKeyword(`${process.env.SEARCHKEYWORD}`);
