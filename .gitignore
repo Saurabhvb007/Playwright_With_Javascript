@@ -7,5 +7,5 @@ node_modules/
 /junit-test-report.xml
 /allure-report
 /allure-results
-/.DS_Store
+
 /test-data/.DS_Store
