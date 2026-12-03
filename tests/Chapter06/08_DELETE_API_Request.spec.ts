@@ -17,7 +17,7 @@ test.use({
 
 test(
     'Create DELETE API Request using Playwright & TypeScript',
-    { tag: ['@PlaywrightWithJenkins'] },
+    { tag: ['@PlaywrightWithJenkins', '@PlaywrightWithAzureDevOpsPipeline'] },
     async ({ request }) => {
 
         const firstName = faker.person.firstName();
