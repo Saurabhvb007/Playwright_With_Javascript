@@ -48,7 +48,7 @@ export default defineConfig({
     actionTimeout: 20000, //maximum time each action such as `click()` can take
     testIdAttribute: "data-tab-item",
     screenshot: "only-on-failure",
-    headless: false,
+    headless: !!process.env.CI,
     /* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
     trace: "on-first-retry",
    // launchOptions: { args: ["--start-maximized"] },
