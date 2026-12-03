@@ -16,7 +16,7 @@ test.use({
 });
 
 test(
-    'Create DELETE API Request using Playwright & TypeScript',
+    '[10,11] Create DELETE API Request using Playwright & TypeScript',
     { tag: ['@PlaywrightWithJenkins', '@PlaywrightWithAzureDevOpsPipeline'] },
     async ({ request }) => {
 

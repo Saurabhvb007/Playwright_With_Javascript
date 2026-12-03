@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("test",{ tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
+test("[3] test",{ tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
   await test.step("Navigating to URL", async () => {
     await page.goto("https://github.com/");
     await page.getByRole("link", { name: "Sign in" }).click();
@@ -25,7 +25,7 @@ test("test",{ tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubA
   });
 });
 
-test('Test 2 will fail', { tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
+test('[8] Test 2 will fail', { tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
   await page.goto('https://www.youtube.com/@testerstalk');
   expect(true).toBe(false);
 });

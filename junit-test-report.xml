@@ -1,2 +1,89 @@
-<testsuites id="" name="" tests="0" failures="0" skipped="0" errors="0" time="0.3417720000000001">
+<testsuites id="" name="" tests="3" failures="1" skipped="0" errors="0" time="16.171189">
+<testsuite name="Chapter01\01_Record_Test.spec.ts" timestamp="2026-12-03T07:31:36.019Z" hostname="Google Chrome" tests="2" failures="1" skipped="0" time="9.799" errors="0">
+<testcase name="test" classname="Chapter01\01_Record_Test.spec.ts" time="4.477">
+</testcase>
+<testcase name="Test 2 will fail" classname="Chapter01\01_Record_Test.spec.ts" time="5.322">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|test-results\Chapter01-01_Record_Test-Test-2-will-fail-Google-Chrome\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\Chapter01-01_Record_Test-Test-2-will-fail-Google-Chrome\video.webm]]
+
+[[ATTACHMENT|test-results\Chapter01-01_Record_Test-Test-2-will-fail-Google-Chrome\error-context.md]]
+]]>
+</system-out>
+<failure message="expect(received).toBe(expected) // Object.is equality" type="expect.toBe">
+<![CDATA[  [Google Chrome] › Chapter01\01_Record_Test.spec.ts:28:1 › Test 2 will fail @PlaywrightWithAzureDevOpsPipeline @PlaywrightWithGitHubActions 
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: false
+    Received: true
+
+      28 | test('Test 2 will fail', { tag: ['@PlaywrightWithAzureDevOpsPipeline','@PlaywrightWithGitHubActions'] }, async ({ page }) => {
+      29 |   await page.goto('https://www.youtube.com/@testerstalk');
+    > 30 |   expect(true).toBe(false);
+         |                ^
+      31 | });
+        at C:\Azure-DevOps\Saurabh_Playwright_Automation\tests\Chapter01\01_Record_Test.spec.ts:30:16
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\test-results\Chapter01-01_Record_Test-Test-2-will-fail-Google-Chrome\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\test-results\Chapter01-01_Record_Test-Test-2-will-fail-Google-Chrome\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\test-results\Chapter01-01_Record_Test-Test-2-will-fail-Google-Chrome\error-context.md
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="Chapter06\08_DELETE_API_Request.spec.ts" timestamp="2026-12-03T07:31:36.019Z" hostname="Google Chrome" tests="1" failures="0" skipped="0" time="1.599" errors="0">
+<testcase name="Create DELETE API Request using Playwright &amp; TypeScript" classname="Chapter06\08_DELETE_API_Request.spec.ts" time="1.599">
+<system-out>
+<![CDATA[POST API Response: {
+  "bookingid": 417,
+  "booking": {
+    "firstname": "Lenora",
+    "lastname": "Schamberger",
+    "totalprice": 6685,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2025-01-25",
+      "checkout": "2025-01-27"
+    },
+    "additionalneeds": "breakfast"
+  }
+}
+Booking ID: [33m417[39m
+GET API Response: {
+  "firstname": "Lenora",
+  "lastname": "Schamberger",
+  "totalprice": 6685,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}
+Token: d19cd4bf5febb00
+PATCH API Response: {
+  "firstname": "Testers Talk",
+  "lastname": "Schamberger",
+  "totalprice": 6685,
+  "depositpaid": true,
+  "bookingdates": {
+    "checkin": "2025-01-25",
+    "checkout": "2025-01-27"
+  },
+  "additionalneeds": "breakfast"
+}
+DELETE API Response: Created
+]]>
+</system-out>
+</testcase>
+</testsuite>
 </testsuites>
